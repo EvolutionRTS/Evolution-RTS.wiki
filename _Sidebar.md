@@ -1,6 +1,6 @@
 ####[[Home]]
 
-####Controls
+####[[Controls]]
 
 ####Gameplay
 
@@ -8,7 +8,7 @@
  * Resources
  * Power
  * Supply
- * Giving Orders
+ * [[Giving Orders|GivingOrders]]
 
 ####Strategy
 
@@ -25,4 +25,4 @@
  * All Terrains
  * Amphibious
  * Aircraft
- * Endbringers
+ * [[Endbringers]]
