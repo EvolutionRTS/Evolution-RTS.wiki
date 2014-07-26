@@ -1,0 +1,1 @@
+TODO: Repeat, line orders, fight command, don't use attack ground instead of fight, CTRL move.
