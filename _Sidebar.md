@@ -4,7 +4,7 @@
 
 ####Gameplay
 
- * Basics
+ * [[Basics|GameplayBasics]]
  * Resources
  * Power
  * Supply
