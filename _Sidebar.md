@@ -8,6 +8,7 @@
  * Resources
  * Power
  * Supply
+ * Unit Orders
 
 ####Strategy
 
