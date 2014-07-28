@@ -1,4 +1,4 @@
-Towers are very effective at controlling early game raiding and holding positions more securely. Having extra engineers at hand is never a bad thing as they can deploy emergency turrets or put up forward turrets to support your main army.
+Towers are very effective at controlling early game raiding and holding positions more securely. Having extra engineers at hand is never a bad thing as they can deploy emergency defenses or put up forward turrets to support your main army.
 
 ### Lightning Rod
 * Cost: 
