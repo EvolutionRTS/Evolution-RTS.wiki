@@ -10,6 +10,8 @@ The Leveler is a dedicated anti-unit platform and it excels in this role. Its ma
 
 ### Anarchid
 
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eexkrabgroth.png)
+
 The Anarchid is made to destroy buildings and as long as it gets close enough to the enemy base it will kill an Immolator in a second and an advanced generator in two. It can't attack mobile units however and therefore must never be left unguarded. Anarchid and Leveler make a particularly deadly combo, able to be stopped only by a swarm of gunships.
 
 ### Nuke arty
