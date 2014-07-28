@@ -1,16 +1,16 @@
-Aircraft can have the ability to be the most destructive units in Evolution RTS or the can be utterly destroyed in seconds. They are not recommended to be used alone, but the ability to command and counter aircraft can determine whether or not you win or lose any given match. Surprising your opponent with air units is the best way for them to be effective as early in the game your opponent will most likely have very few ways to deal with air units.
+Aircraft can have the ability to be the most destructive units in Evolution RTS or the can be utterly destroyed in seconds. They are not recommended to be used alone, but the ability to command and counter aircraft can determine whether or not you win or lose any given match. Surprising your opponent with air units is the best way for them to be effective, as early in the game your opponent will most likely have very few ways to deal with air units.
 
 ### The Originator
 * Cost:
 * health:
-* Has the ability to construct buildings and convert energy cores into drones.
+* Has the ability to construct buildings.
 
 ### Airscout
 *Cost:
 *Health:
 *
 
-The Airscout is unrivaled in it's ability to find your enemy and figure out what they are doing. It has the ability to find units even if they are cloaked (as long as they are moving) or underwater. Using one of these before performing a bombing run or a light raid can allow you to avoid enemy towers and units.
+The Airscout is unrivaled in its ability to find your enemy and figure out what they are doing. It has the ability to find units even if they are cloaked (as long as they are moving) or underwater. Using one of these before performing a bombing run or a light raid can allow you to avoid enemy towers and units.
 
 ### Wildcat
 * Cost:
@@ -32,6 +32,10 @@ The Koyote is the best way to deal with enemy aircraft as they have the ability 
 *
 
 The Cardinal is the true reason to keep air superiority and to shake in your boots when an Airscout flies overhead. The Cardinal has the ability to quickly strike at your main base and shatter your most important structures. Make sure that your Cardinals get to their destination by using Koyote support and quickly follow bombing raids with immediate ground encounters to take advantage of their losses in production of units and energy economy.
+
+The Cardinal has a very long reload so make sure to retreat to safety after a bombing run.
+
+Cardinals don't attack automatically so you'll need to press A and click on your target to make them fire. This is a good thing since it allows you to focus fire on important structures without worrying about your bombers wasting shots on a random lightning rod.
 
 ### Charter
 * Cost:
