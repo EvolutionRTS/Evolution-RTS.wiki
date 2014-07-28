@@ -4,7 +4,7 @@ Endbringers are the most powerful units designed to break stalemates and bring a
 
 ### Leveler
 
-The Leveler is a dedicated anti-unit platform and it excels in this role. Its machine guns shred enemy tanks and its high HP gives it good survivability. However don't overestimate that survivability, as swarmed with a sufficient amount of units it will go down rather quickly. Turrets are the bane of Leveler as it can't damage buildings.
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eextankdestroyer.png)The Leveler is a dedicated anti-unit platform and it excels in this role. Its machine guns shred enemy tanks and its high HP gives it good survivability. However don't overestimate that survivability, as swarmed with a sufficient amount of units it will go down rather quickly. Turrets are the bane of Leveler as it can't damage buildings.
 
 ### Anarchid
 
