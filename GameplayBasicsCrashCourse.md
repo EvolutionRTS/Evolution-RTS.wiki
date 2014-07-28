@@ -4,7 +4,7 @@ Energy is only used for units to fire, shields, nukes etc.
 
 Energy is not used for building, but you will need tons of it because it is often depleted by units firing their weapons in battles, or shields powering up or simply used by metal makers when converting energy to metal (it's also used to build nukes).
 
-Without energy, your units can't fire. Along those lines, build storage. Build LOTS of storage. Storage buildings increase the total amount of metal and energy that you can store, and so in that way act like capacitors for your army. Storage buildings are quite possibly the most important buildings in your base.
+Without energy, your units can't fire. Along those lines, build storage. Storage buildings increase the total amount of metal and energy that you can store, and so in that way act like capacitors for your army. Storage buildings are quite possibly the most important buildings in your base.
 
 In order to tech up put generators next to your factories.
 
