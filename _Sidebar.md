@@ -12,8 +12,8 @@
 
 ####Strategy
 
- * Raiding
- * Expanding
+ * [[Raiding|StrategyRaiding]]
+ * [[Expanding|StrategyExpanding]]
  * Energy Cores
  * Countering Enemy Units
 
