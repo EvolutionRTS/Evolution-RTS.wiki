@@ -16,7 +16,7 @@
  * [[Raiding|StrategyRaiding]]
  * [[Expanding|StrategyExpanding]]
  * Energy Cores
- * Countering Enemy Units
+ * [[Countering Enemy Units]]
 
 ####Unit Guide
 
