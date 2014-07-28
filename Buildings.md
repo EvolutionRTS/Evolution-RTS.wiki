@@ -1,4 +1,7 @@
 ### Metal Extractor (MEX)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emetalextractor.png)
+
 * Cost: 20 metal 
 * Health: 
 * .5 metal per second income
@@ -6,6 +9,9 @@
 The metal extractor is the most important building in Evolution RTS. It is the cheapest way of producing metal which is how you build every other object in the game. Starting with 5-7 of these is manditory and should be quickly followed by as many more of these that you can possibly defend and then a few more after that. Never stop building these unless there are no more spots. Then blow up your opponent's metal extractors and build more. 
 
 ### Metal Maker
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emaker.png)
+
 * Cost: 40 metal
 * Health:
 * Uses 5 energy per second to output .5 metal per second
@@ -13,7 +19,10 @@ The metal extractor is the most important building in Evolution RTS. It is the c
 
 The metal maker costs double that of the metal extractor and also requires that you have energy to power it as well. Only build these if you can not build any more metal extractors safely.
 
-### Basic Generator 
+### Basic Generator
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/esolar2.png)
+
 * Cost:
 * Health:
 * Produces:
@@ -21,6 +30,9 @@ The metal maker costs double that of the metal extractor and also requires that 
 The basic generator is what you build when you have minimal metal income and build power. It is highly suggested to build at least enough of these to build basic military units before moving on to build any other type of generator.
 
 ### Geothermal Generator
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/egeothermal.png)
+
 * Cost:
 * Health:
 * Produces:
@@ -28,6 +40,9 @@ The basic generator is what you build when you have minimal metal income and bui
 The Geothermal Generator is the most efficient generator for it's cost in the game. This makes it possible to build one of these at the beginning of the game instead of basic generators but is still risky due to the commitment it will take to fund it while defending yourself. Otherwise capturing these can be highly beneficial to you as it could give you that tiny edge you need to win.
 
 ### Advanced Generator
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/efusion2.png)
+
 * Cost:
 * Health:
 * Produces:
@@ -36,6 +51,9 @@ The advanced generator is more cost effective than the basic generator in every 
 
 
 ### Storage Facility
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/estorage.png)
+
 * Cost:
 * Health:
 * Allows 250 more metal and energy to be stored.
@@ -43,6 +61,9 @@ The advanced generator is more cost effective than the basic generator in every 
 The Storage Facility is a nice tool to have at your disposal. It is particularly useful when collecting cores from dead units, at the beginning of large fights when you are employing burst units, and when using stealth to prevent accidental energy tanking.
 
 ### Radar Tower
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eradar2.png)
+
 * Cost:
 * Health:
 * 
@@ -57,7 +78,10 @@ Also gives a large radius of seismic detection that will detect enemy unit movem
 
 The radar jammer is very useful for tricking your opponents. Use this to hide economy or units that you don't wish to be seen to try to get a drop on your opponent. Can also be used as bait for bombers as well as for scaring off your opponent if they think there is something scary hiding inside it.
 
-### Long Range Plasma Cannon (LRPC)
+### Executioner Long Range Plasma Cannon (LRPC)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elrpc.png)
+
 * Cost:
 * Health:
 * 
@@ -72,6 +96,9 @@ The LRPC is a mid to late game barrage tower. If your opponent is using lots of 
 The Protector is also a mid to late game building that is designed to counter LRPC's, Nuke Silos, and general artillery fire coming from your opponents. They are very effective at covering large areas but more than one will have to be placed if you want to protect from massive barrages. Building shields in groups is much more effective as they share regeneration.
 
 ### Nuclear Missile Silo
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/esilo.png)
+
 * Cost:
 * Health:
 * 
