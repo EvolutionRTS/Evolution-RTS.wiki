@@ -5,6 +5,7 @@
 ####Gameplay
 
  * [[Basics|GameplayBasics]]
+ * * [[Crash Course|GameplayBasicsCrashCourse]]
  * Resources
  * Power
  * Supply
