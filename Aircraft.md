@@ -1,4 +1,4 @@
-Aircraft can have the ability to be the most destructive units in Evolution RTS or the can be utterly destroyed in seconds. They are not recommended to be used alone, but the ability to command and counter aircraft can determine whether or not you win or lose any given match. Surprising your opponent with air units is the best way for them to be effective, as early in the game your opponent will most likely have very few ways to deal with air units.
+Aircraft can have the ability to be the most destructive units in Evolution RTS or they can be utterly destroyed in seconds. They are not recommended to be used alone, but the ability to command and counter aircraft can determine whether or not you win or lose any given match. Surprising your opponent with air units is the best way for them to be effective, as early in the game your opponent will most likely have very few ways to deal with them.
 
 ### The Originator
 
