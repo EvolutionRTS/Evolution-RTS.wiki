@@ -3,7 +3,7 @@ TODO: Repeat.
 # Line orders:
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/Bold/move.png) ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/Bold/fight.png)
-When giving a move order to the units, try holding the right mouse button and drag rather than simply right clicking. This allows units to follow a custom formation defined by the line you draw.
+When giving a move or fight order to your units, try holding the right mouse button and drag rather than simply right clicking. This allows units to follow a custom formation defined by the line you draw.
 
 # Fight command:
 
@@ -15,6 +15,13 @@ The fight command is the equivalent of the attack move command in other RTS game
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/Bold/attack.png)
 You can force your units to attack the ground. This is often used to make artilleries or bombers bombard an area or to force units to fire at targets they normally would not. To do so, press the "A" key or click the attack button in the orders panel, then left click on that dirt patch you hate so much. Be careful not to confuse this with the fight command, you do not want to see your units shooting at the ground while being pummelled by enemy units.
 
+# Repeat command
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/Bold/repeat.png)
+Repeat commands will cause the selected unit to repeat it's given orders over and over until it dies. This can be useful for factories, so that you can set up your build queue and have the factory continually producing units with no further input from you.
+
+Repeat commands can also be extremely useful for engineers. For example you can give a repeat commands to an engineer and have him build all of your base structures then anytime one of those structures is destroyed the engineer will go back and rebuild the structure without being told by you.
+
 # CTRL move:
 
-Holding the "CTRL" key while giving a move/fight command causes the units to move at the speed of the slowest unit in the group.
+Holding the "CTRL" key while giving a move/fight command causes the units to move at the speed of the slowest unit in the group. Ideally the best way to use this command is with a line move or a line fight order. This way you can ensure that your entire army reaches the front lines at the same time as opposed to coming in piecemeal, one by one.
