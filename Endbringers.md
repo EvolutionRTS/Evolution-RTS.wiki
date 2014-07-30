@@ -19,3 +19,5 @@ The Anarchid is made to destroy buildings and as long as it gets close enough to
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eexnukearty.png)
 
 No one makes this one.
+
+Edit: Now they do.
