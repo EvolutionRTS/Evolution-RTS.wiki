@@ -44,9 +44,9 @@ The Rooter is the only turret that functions under the water and has the ability
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emine.png)
 
-*Cost:
-*Health:
-*
+*Cost:5
+*Health:10
+*An inexpensive (and perhaps ineffective) way of telling your adversary to back off.
 
 
 ### Kmar
@@ -55,7 +55,7 @@ The Rooter is the only turret that functions under the water and has the ability
 
 *Cost
 *Health:
-*
+*Nobody likes Kmar. Kmar is sad.
 
 
 
