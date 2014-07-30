@@ -1,5 +1,6 @@
 ### Repeat command
 
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/states/repeat_off.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/states/repeat_on.png)
 
 Repeat commands will cause the selected unit to repeat it's given orders over and over until it dies. This is *extremely* useful for factories, so that you can set up your build queue and have the factory continually producing units with no further input from you which prevents you from building up excess metal and wasting it. You can enable/disable repeat by pressing `Q`.
