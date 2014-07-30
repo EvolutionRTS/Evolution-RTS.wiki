@@ -17,7 +17,7 @@ You can force your units to attack the ground. This is often used to make artill
 
 # Repeat command
 
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/Bold/repeat.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/LuaUI/Images/commands/states/repeat_on.png)
 Repeat commands will cause the selected unit to repeat it's given orders over and over until it dies. This can be useful for factories, so that you can set up your build queue and have the factory continually producing units with no further input from you.
 
 Repeat commands can also be extremely useful for engineers. For example you can give a repeat commands to an engineer and have him build all of your base structures then anytime one of those structures is destroyed the engineer will go back and rebuild the structure without being told by you.
