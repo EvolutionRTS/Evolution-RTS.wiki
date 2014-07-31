@@ -13,10 +13,10 @@
 
 ####Strategy
 
- * [[Strategy:-Raiding]]
- * [[Strategy:-Expanding]]
- * [[Strategy:-Energy Cores]]
- * [[Strategy:-Countering Enemy Units]]
+ * [[Raiding|Strategy:-Raiding]]
+ * [[Expanding|Strategy:-Expanding]]
+ * [[Energy Cores|Strategy:-Energy Cores]]
+ * [[Countering Enemy Units|Strategy:-Countering Enemy Units]]
 
 ####Unit Guide
 
