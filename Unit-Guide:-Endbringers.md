@@ -18,6 +18,4 @@ The Anarchid is made to destroy buildings and as long as it gets close enough to
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eexnukearty.png)
 
-No one makes this one.
-
-Edit: Now they do.
+The Lacerator is a saturation artillery vehicle. It's accuracy is terrible, and each shot is not particularly powerful, but it blankets a HUGE area in utter destruction. Extremely long ranged.
