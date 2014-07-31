@@ -7,3 +7,5 @@ Category — Title
 
 As an example:
 [[Gameplay — Basics|Gameplay-—-Basics]]
+
+EM Dashes (Hyphens) can be typed on your keyboard by pressing `alt+0151`.
