@@ -20,10 +20,10 @@
 
 ####Unit Guide
 
- * [[Buildings]]
- * [[Turrets|Defenses]]
+ * [[Buildings|Unit-Guide:-Buildings]]
+ * [[Defenses|Unit-Guide:-Defenses]]
  * Hovers
  * All Terrains
  * Amphibious
- * [[Aircraft]]
- * [[Endbringers]]
+ * [[Aircraft|Unit-Guide:-Aircraft]]
+ * [[Endbringers|Unit-Guide:-Endbringers]]
