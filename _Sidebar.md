@@ -4,12 +4,12 @@
 
 ####Gameplay
 
- * [[Basics|GameplayBasics]]
-  * [[Crash Course|GameplayBasicsCrashCourse]]
+ * [[Basics|Gameplay:-Basics]]
+  * [[Crash Course|Gameplay:-Basics:-Crash-Course]]
  * Resources
  * Power
  * Supply
- * [[Giving Orders|GivingOrders]]
+ * [[Giving Orders|Gameplay:-Giving-Orders]]
 
 ####Strategy
 
