@@ -29,7 +29,7 @@ The basic generator is what you build when you have minimal metal income and bui
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/egeothermal.png)
 
-* Provides: +7 Energy, +7 Power (Small Radius), +20 Supply
+* Provides: +7 Energy, +7 Power (Medium Radius), +20 Supply
 
 The Geothermal Generator is the most efficient generator for it's cost in the game. This makes it possible to build one of these at the beginning of the game instead of basic generators but is still risky due to the commitment it will take to fund it while defending yourself. Otherwise capturing these can be highly beneficial to you as it could give you that tiny edge you need to win.
 
@@ -37,7 +37,7 @@ The Geothermal Generator is the most efficient generator for it's cost in the ga
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/efusion2.png)
 
-* Provides: +10 Energy, +10 Power (Small Radius), +30 Supply
+* Provides: +10 Energy, +10 Power (Large Radius), +30 Supply
 
 The advanced generator is more cost effective than the basic generator in every aspect other than supply. If you have the income to support building these then they are definitely worth building.
 
