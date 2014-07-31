@@ -5,6 +5,6 @@ Every tab in the build menu has a key next to its name. Pressing the key display
 Key           | Action
 ------------- | -------------
 CTRL+Q        | Build metal extractors in a circle
-F             | Fight command (see [[Giving Orders|GivingOrders]])
+F             | Fight command (see [[Giving Orders|Gameplay-—-Giving-Orders]])
 K             | Cloak/Uncloak selected units
 S             | Stop current action
