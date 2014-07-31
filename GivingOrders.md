@@ -31,7 +31,14 @@ If you give an order while holding `Shift` it will get queued up after the order
 
 ### Making blocks of buildings
 
-When placing a building you can hold `Shift` to place several in a line. While doing that use `X` and `Z` to change the spacing between the buildings. Holding 'SHIFT' and `ALT` will allow you to queue up a rectangular block of buildings. Holding 'SHIFT' and 'CTRL' will allow you to surround a unit with your selected building.
+When placing a building you can hold `Shift` to place several in a line. While doing that use `X` and `Z` to change the spacing between the buildings. 
+https://raw.githubusercontent.com/wiki/EvolutionRTS/Evolution-RTS/images/building-line.jpg
+
+Holding 'SHIFT' and `ALT` will allow you to queue up a rectangular block of buildings.
+https://raw.githubusercontent.com/wiki/EvolutionRTS/Evolution-RTS/images/block-of-buildings.jpg
+
+Holding 'SHIFT' and 'CTRL' will allow you to surround a unit with your selected building.
+https://raw.githubusercontent.com/wiki/EvolutionRTS/Evolution-RTS/images/building-surround.jpg
 
 ### CTRL move
 
