@@ -28,11 +28,12 @@ You can force your units to attack the ground. This is often used to make artill
 ### Order queue
 
 If you give an order while holding `Shift` it will get queued up after the orders you already gave to that unit. Holding `Space` instead places the order to the front of the queue which makes the unit abandon whatever it's doing and execute your order immediately and then return to its previous duties. You can even hold `Shift` and `Space` at the same time which will allow you to place orders in the middle of the queue.
+![](images/building-queue.jpg)
 
 ### Making blocks of buildings
 
 When placing a building you can hold `Shift` to place several in a line.
-![](images/building-line.jpg)
+![](images/building-surround.jpg)
 
 Holding `SHIFT` and `ALT` will allow you to queue up a rectangular block of buildings.
 ![](images/block-of-buildings.jpg)
