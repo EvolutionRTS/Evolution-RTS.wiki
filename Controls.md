@@ -6,5 +6,5 @@ Key           | Action
 ------------- | -------------
 CTRL+Q        | Build metal extractors in a circle
 F             | Fight command (see [[Giving Orders|GivingOrders]])
-K             | Cloack/uncloack selected units
+K             | Cloack/uncloak selected units
 S             | Stop current action
