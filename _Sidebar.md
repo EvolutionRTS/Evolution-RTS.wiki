@@ -14,9 +14,9 @@
 ####Strategy
 
  * [[Raiding|Strategy-—-Raiding]]
-  * [[Raiding|Strategy-—-Raiding#amphibious-amphib-snake]]
-  * [[Raiding|Strategy-—-Raiding#all-terrain-at-recluse]]
-  * [[Raiding|Strategy-—-Raiding#hovercraft-factory-kite]]
+  * [[Amphibious Snake|Strategy-—-Raiding#amphibious-amphib-snake]]
+  * [[All Terrain Recluse|Strategy-—-Raiding#all-terrain-at-recluse]]
+  * [[Hovertank Kite|Strategy-—-Raiding#hovercraft-factory-kite]]
  * [[Expanding|Strategy-—-Expanding]]
  * [[Energy Cores|Strategy-—-Energy Cores]]
  * [[Countering Enemy Units|Strategy-—-Countering Enemy Units]]
