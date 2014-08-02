@@ -9,6 +9,7 @@
  * [[Resources|Gameplay-—-Resources]]
   * [[Metal|Gameplay-—-Resources#metal]]
   * [[Energy|Gameplay-—-Resources#energy]]
+  * [[Storage|Gameplay-—-Resources#storage]]
  * Power
  * Supply
  * [[Giving Orders|Gameplay-—-Giving-Orders]]
