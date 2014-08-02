@@ -27,6 +27,6 @@
  * [[Defenses|Unit-Guide-—-Defenses]]
  * Hovers
  * All Terrains
- * Amphibious
+ * [[Amphibious|Unit-Guide-—-Amphibious]]
  * [[Aircraft|Unit-Guide-—-Aircraft]]
  * [[Endbringers|Unit-Guide-—-Endbringers]]
