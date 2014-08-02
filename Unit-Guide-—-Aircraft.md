@@ -2,7 +2,7 @@
 
 Aircraft can have the ability to be the most destructive units in Evolution RTS or they can be utterly destroyed in seconds. They are not recommended to be used alone, but the ability to command and counter aircraft can determine whether or not you win or lose any given match. Surprising your opponent with air units is the best way for them to be effective, as early in the game your opponent will most likely have very few ways to deal with them.
 
-### The Originator
+## The Originator
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eairengineer.png)
 
@@ -11,7 +11,7 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 * Armor type:Light
 * Has the ability to construct buildings.
 
-### Airscout
+## Airscout (Scout)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/escout.png)
 
@@ -20,7 +20,7 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 * Armor type:Light
 * The Airscout is unrivaled in its ability to find your enemy and figure out what they are doing. It has the ability to find units even if they are cloaked (as long as they are moving) or underwater. Using one of these before performing a bombing run or a light raid can allow you to avoid enemy towers and units.
 
-### Wildcat
+## Wildcat (Gunship)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/egunship2.png)
 
@@ -29,7 +29,9 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 * Armor type:Armored
 * The Wildcat is what you deploy to destroy enemy ground troops. Considering their speed they are one of the best ways to destroy raiding parties in your territory as well as taking out undefended enemy economy or troops without any losses if you control them properly. Beware of any anti air and either avoid or focus it in fights.
 
-### Koyote
+### Countered By:
+
+## Koyote (Air Superiority Fighter)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/efighter.png)
 
@@ -38,7 +40,9 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 * Armor type:Light
 * The Koyote is the best way to deal with enemy aircraft as they have the ability to take them out far before they arrive at your base. It also has the ability to take out the enemies air factory giving you true air superiority making it the best unit in the game. Use them as interceptors for your Cardinal squadrons and wildcats to prevent enemy Koyotes from ruining your day.
 
-### Cardinal
+### Countered By:
+
+## Kamper (Bomber)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ebomber.png)
 
@@ -51,7 +55,9 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 
 * Cardinals don't attack automatically so you'll need to press A and click on your target to make them fire. This is a good thing since it allows you to focus fire on important structures without worrying about your bombers wasting shots on a random lightning rod.
 
-### Charter
+### Countered By:
+
+## Charter (Transport)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/etransport.png)
 
