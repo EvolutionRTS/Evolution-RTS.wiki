@@ -11,9 +11,6 @@
 * Armor type:Light
 * Has the ability to construct buildings.
 
-### Countered By:
-
-
 ## Snake
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
