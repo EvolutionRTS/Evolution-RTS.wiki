@@ -2,7 +2,7 @@
 
 
 
-### The Developer
+## The Developer
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibengineer.png)
 
@@ -11,7 +11,10 @@
 * Armor type:Light
 * Has the ability to construct buildings.
 
-### Snake
+### Countered By:
+
+
+## Snake
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
 
@@ -19,7 +22,9 @@
 * Health:120
 * Armor type:Light
 
-### Dicer
+### Countered By:
+
+## Dicer
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibriot.png)
 
@@ -27,7 +32,9 @@
 * Health:340
 * Armor type:Light
 
-### Razor
+### Countered By:
+
+## Razor
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 
@@ -35,7 +42,9 @@
 * Health:360
 * Armor type:Light
 
-### Ikinz
+### Countered By:
+
+## Ikinz
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibaa.png)
 
@@ -44,7 +53,9 @@
 * Armor type:Light
 * Named after the great Ikinz, this unit rips air units apart as fast as Ikinz himself rips you apart.
 
-### Spitter
+### Countered By:
+
+## Spitter
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
 
@@ -52,10 +63,14 @@
 * Health:320
 * Armor type:Light
 
-### Assimilator
+### Countered By:
+
+## Assimilator
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibarty.png)
 
 * Cost:36
 * Health:300
 * Armor type:Light
+
+### Countered By:
