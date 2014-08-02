@@ -7,6 +7,8 @@
  * [[Basics|Gameplay-—-Basics]]
   * [[Crash Course|Gameplay-—-Basics-—-Crash-Course]]
  * [[Resources|Gameplay-—-Resources]]
+  * [[Metal|Gameplay-—-Resources#metal]]
+  * [[Energy|Gameplay-—-Resources#energy]]
  * Power
  * Supply
  * [[Giving Orders|Gameplay-—-Giving-Orders]]
