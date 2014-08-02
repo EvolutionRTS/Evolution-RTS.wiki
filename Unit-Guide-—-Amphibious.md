@@ -19,7 +19,7 @@
 * Health:120
 * Armor type:Light
 
-### Countered By:
+### Countered by:
 
 ## Dicer
 
@@ -29,7 +29,7 @@
 * Health:340
 * Armor type:Light
 
-### Countered By:
+### Countered by:
 
 ## Razor
 
@@ -39,7 +39,7 @@
 * Health:360
 * Armor type:Light
 
-### Countered By:
+### Countered by:
 
 ## Ikinz
 
@@ -50,7 +50,7 @@
 * Armor type:Light
 * Named after the great Ikinz, this unit rips air units apart as fast as Ikinz himself rips you apart.
 
-### Countered By:
+### Countered by:
 
 ## Spitter
 
@@ -60,7 +60,7 @@
 * Health:320
 * Armor type:Light
 
-### Countered By:
+### Countered by:
 
 ## Assimilator
 
@@ -70,4 +70,4 @@
 * Health:300
 * Armor type:Light
 
-### Countered By:
+### Countered by:
