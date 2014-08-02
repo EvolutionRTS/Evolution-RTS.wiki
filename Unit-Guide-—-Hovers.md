@@ -19,6 +19,8 @@
 * Health:250
 * Armor type:Light
 
+### Countered by:
+
 ## Spas
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eriottank2.png)
@@ -26,6 +28,8 @@
 * Cost:25
 * Health:300
 * Armor type:Armored
+
+### Countered by:
 
 ## Crusher
 
@@ -35,6 +39,8 @@
 * Health:375
 * Armor type:Armored
 
+### Countered by:
+
 ## Droplet
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
@@ -42,6 +48,8 @@
 * Cost:32
 * Health:320
 * Armor type:Light
+
+### Countered by:
 
 ## Paladin
 
@@ -51,6 +59,8 @@
 * Health:600
 * Armor type:Light
 
+### Countered by:
+
 ## ShadowFury
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eartytank.png)
@@ -58,3 +68,5 @@
 * Cost:36
 * Health:300
 * Armor type:Light
+
+### Countered by:
