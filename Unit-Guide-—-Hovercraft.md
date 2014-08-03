@@ -21,17 +21,17 @@
 
 ## Countered by:
 
+### [Razor](Unit-Guide-—-Amphibious#razor)
+
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 
-[Razor](Unit-Guide-—-Amphibious#razor)
+### [Recluse](Unit-Guide-—-All-Terrain#recluse)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 
-[Recluse](Unit-Guide-—-All-Terrain#recluse)
+### [Crusher](Unit-Guide-—-Hovercraft#crusher)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
-
-[Crusher](Unit-Guide-—-Hovercraft#crusher)
 
 # Spas
 
