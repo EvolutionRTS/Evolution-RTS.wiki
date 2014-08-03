@@ -25,6 +25,10 @@ The fight command is the equivalent of the attack move command in other RTS game
 
 You can force your units to attack the ground. This is often used to make artillery or bombers bombard an area or to force units to fire at targets they normally would not. To do so, press the `A` key or click the attack button in the orders panel, then left click on that dirt patch you hate so much. Be careful not to confuse this with the fight command, you do not want to see your units shooting at the ground while being pummeled by enemy units.
 
+### CTRL move
+
+Holding the `CTRL` key while giving a move/fight command causes the units to move at the speed of the slowest unit in the group. Ideally the best way to use this command is with a line move or a line fight order. This way you can ensure that your entire army reaches the front lines at the same time as opposed to coming in piecemeal, one by one.
+
 ### Order queue
 
 If you give an order while holding `Shift` it will get queued up after the orders you already gave to that unit. Holding `Space` instead places the order to the front of the queue which makes the unit abandon whatever it's doing and execute your order immediately and then return to its previous duties. You can even hold `Shift` and `Space` at the same time which will allow you to place orders in the middle of the queue.
@@ -43,7 +47,3 @@ Holding `SHIFT` and `CTRL` will allow you to surround a unit with your selected 
 
 You can change the building spacing with the `Z` and `X` (`Mouse4` and `Mouse5`) keys/buttons.
 ![](images/building-spacing.jpg)
-
-### CTRL move
-
-Holding the `CTRL` key while giving a move/fight command causes the units to move at the speed of the slowest unit in the group. Ideally the best way to use this command is with a line move or a line fight order. This way you can ensure that your entire army reaches the front lines at the same time as opposed to coming in piecemeal, one by one.
