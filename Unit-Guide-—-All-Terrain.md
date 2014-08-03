@@ -22,6 +22,15 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ## Countered by:
 
+### [Dicer](Unit-Guide-—-Amphibious#dicer), [Razor](Unit-Guide-—-Amphibious#razor), [Mossberg](Unit-Guide-—-All-Terrain#mossberg), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Spas](Unit-Guide-—-Hovercraft#spas), [Crusher](Unit-Guide-—-Hovercraft#crusher)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibriot.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eriottank2.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+
 # Mossberg
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
