@@ -21,7 +21,7 @@
 
 ## Countered by:
 
-### [Razor](Unit-Guide-—-Amphibious#razor), [Recluse](Unit-Guide-—-All-Terrain#recluse), [Crusher](Unit-Guide-—-Hovercraft#crusher)
+### [Dicer](Unit-Guide-—-Amphibious#dicer), [Razor](Unit-Guide-—-Amphibious#razor), [Mossberg](Unit-Guide-—-All-Terrain#mossberg), [Recluse](Unit-Guide-—-All-Terrain#recluse), [Spas](Unit-Guide-—-Hovercraft#spas), [Crusher](Unit-Guide-—-Hovercraft#crusher)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
