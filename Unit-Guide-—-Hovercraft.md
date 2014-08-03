@@ -60,10 +60,11 @@
 
 ## Countered by:
 
-### [Spitter](Unit-Guide-—-Amphibious#spitter), [Basher](Unit-Guide-—-All-Terrain#basher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Basher](Unit-Guide-—-All-Terrain#sledge), [Basher](Unit-Guide-—-All-Terrain#sledge), [Droplet](Unit-Guide-—-Hovercraft#droplet)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
 # Droplet
