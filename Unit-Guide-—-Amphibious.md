@@ -2,7 +2,7 @@
 
 
 
-## The Developer
+# The Developer
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibengineer.png)
 
@@ -11,7 +11,7 @@
 * Armor type:Light
 * Has the ability to construct buildings.
 
-## Snake
+# Snake
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
 
@@ -19,9 +19,9 @@
 * Health:120
 * Armor type:Light
 
-### Countered by:
+## Countered by:
 
-## Dicer
+# Dicer
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibriot.png)
 
@@ -29,9 +29,18 @@
 * Health:340
 * Armor type:Light
 
-### Countered by:
+## Countered by:
 
-## Razor
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
+# Razor
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 
@@ -39,9 +48,9 @@
 * Health:360
 * Armor type:Light
 
-### Countered by:
+## Countered by:
 
-## Ikinz
+# Ikinz
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibaa.png)
 
@@ -50,9 +59,9 @@
 * Armor type:Light
 * Named after the great Ikinz, this unit rips air units apart as fast as Ikinz himself rips you apart.
 
-### Countered by:
+## Countered by:
 
-## Spitter
+# Spitter
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
 
@@ -60,9 +69,9 @@
 * Health:320
 * Armor type:Light
 
-### Countered by:
+## Countered by:
 
-## Assimilator
+# Assimilator
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibarty.png)
 
@@ -70,4 +79,4 @@
 * Health:300
 * Armor type:Light
 
-### Countered by:
+## Countered by:
