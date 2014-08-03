@@ -20,6 +20,9 @@
 * Armor type:Light
 
 ### Countered by:
+[Razor](Unit-Guide-—-Amphibious#razor)
+[Recluse](Unit-Guide-—-All-Terrain#recluse)
+[Crusher](Unit-Guide-—-Hovercraft#crusher)
 
 ## Spas
 
