@@ -59,7 +59,7 @@ Also gives a large radius of seismic detection that will detect enemy unit movem
 
 ### Radar Jammer
 
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ejammer.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ejammer2.png)
 
 * Jams radar in a small area as well as optionally cloaking everything inside of it other than itself.
 
