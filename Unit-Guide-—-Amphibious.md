@@ -60,6 +60,13 @@
 
 ## Countered by:
 
+### [Dicer](Unit-Guide-—-Amphibious#dicer), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibriot.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
 # Ikinz
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibaa.png)
