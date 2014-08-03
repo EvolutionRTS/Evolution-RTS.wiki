@@ -59,17 +59,21 @@ Also gives a large radius of seismic detection that will detect enemy unit movem
 
 ### Radar Jammer
 
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ejammer.png)
+
 * Jams radar in a small area as well as optionally cloaking everything inside of it other than itself.
 
 The radar jammer is very useful for tricking your opponents. Use this to hide economy or units that you don't wish to be seen to try to get a drop on your opponent. Can also be used as bait for bombers as well as for scaring off your opponent if they think there is something scary hiding inside it.
 
-### Executioner Long Range Plasma Cannon (LRPC)
+### Long Range Plasma Cannon (LRPC)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elrpc.png)
 
 The LRPC is a mid to late game barrage tower. If your opponent is using lots of defenses or you just can't get back to their economy, deploy one of these to safely destroy their base from afar. Their shots can be blocked by protectors though, so deploying more than one may be necessary if you wish to use this method.
 
 ### Protector
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eshieldgen.png)
 
 The Protector is also a mid to late game building that is designed to counter LRPC's, Nuke Silos, and general artillery fire coming from your opponents. They are very effective at covering large areas but more than one will have to be placed if you want to protect from massive barrages. Building shields in groups is much more effective as they share regeneration.
 
