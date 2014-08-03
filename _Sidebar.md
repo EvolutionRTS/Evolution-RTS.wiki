@@ -28,7 +28,7 @@
 
  * [[Buildings|Unit-Guide-—-Buildings]]
  * [[Defenses|Unit-Guide-—-Defenses]]
- * [[Hover|Unit-Guide-—-Hover]]
+ * [[Hovercraft|Unit-Guide-—-Hovercraft]]
  * [[All Terrain|Unit-Guide-—-All Terrain]]
  * [[Amphibious|Unit-Guide-—-Amphibious]]
  * [[Aircraft|Unit-Guide-—-Aircraft]]
