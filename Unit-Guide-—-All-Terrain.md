@@ -95,7 +95,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
@@ -114,7 +114,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
