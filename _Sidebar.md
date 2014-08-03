@@ -28,8 +28,8 @@
 
  * [[Buildings|Unit-Guide-—-Buildings]]
  * [[Defenses|Unit-Guide-—-Defenses]]
- * [[Hovers|Unit-Guide-—-Hovers]]
+ * [[Hovers|Unit-Guide-—-Hover]]
  * [[All Terrains|Unit-Guide-—-All Terrain]]
  * [[Amphibious|Unit-Guide-—-Amphibious]]
  * [[Aircraft|Unit-Guide-—-Aircraft]]
- * [[Endbringers|Unit-Guide-—-Endbringers]]
+ * [[Endbringers|Unit-Guide-—-Endbringer]]
