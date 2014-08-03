@@ -57,6 +57,12 @@
 
 ## Countered by:
 
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Basher](Unit-Guide-—-All-Terrain#basher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
 # Droplet
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
@@ -66,6 +72,13 @@
 * Armor type:Light
 
 ## Countered by:
+
+### [Snake](Unit-Guide-—-Amphibious#snake), [Razor](Unit-Guide-—-Amphibious#razor), [Recluse](Unit-Guide-—-All-Terrain#recluse), [Kite](Unit-Guide-—-Hovercraft#kite)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
 
 # Paladin
 
