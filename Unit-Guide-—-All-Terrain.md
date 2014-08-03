@@ -2,7 +2,7 @@
 
 All of the units in the All Terrain factory can cloak (Including the factory itself).
 
-## The Architect
+# The Architect
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrengineer.png)
 
@@ -11,7 +11,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Light
 * Has the ability to construct buildings.
 
-## Recluse
+# Recluse
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 
@@ -20,7 +20,9 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Light
 * 
 
-## Mossberg
+## Countered by:
+
+# Mossberg
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
 
@@ -29,7 +31,18 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Armored
 * 
 
-## Shredder
+## Countered by:
+
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
+# Shredder
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterraa.png)
 
@@ -38,7 +51,9 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Armored
 * 
 
-## Basher
+## Countered by:
+
+# Basher
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
 
@@ -47,7 +62,9 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Light
 * 
 
-## Sledge
+## Countered by:
+
+# Sledge
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 
@@ -56,7 +73,9 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Armored
 * 
 
-## Anvil
+## Countered by:
+
+# Anvil
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrassault.png)
 
@@ -65,7 +84,9 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Armored
 * 
 
-## Widow
+## Countered by:
+
+# Widow
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrshield.png)
 
@@ -74,3 +95,5 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Shield:1000
 * Armor type:Light
 * 
+
+## Countered by:
