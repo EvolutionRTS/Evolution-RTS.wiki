@@ -33,7 +33,7 @@ If you give an order while holding `Shift` it will get queued up after the order
 ### Making blocks of buildings
 
 When placing a building you can hold `Shift` to place several in a line.
-![](images/building-surround.jpg)
+![](images/building-line.jpg)
 
 Holding `SHIFT` and `ALT` will allow you to queue up a rectangular block of buildings.
 ![](images/block-of-buildings.jpg)
