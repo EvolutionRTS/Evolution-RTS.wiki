@@ -76,8 +76,6 @@
 * Armor type:Light
 * Named after the great Ikinz, this unit rips air units apart as fast as Ikinz himself rips you apart.
 
-## Countered by:
-
 # Spitter
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
@@ -88,6 +86,13 @@
 
 ## Countered by:
 
+### [Snake](Unit-Guide-—-Amphibious#snake), [Recluse](Unit-Guide-—-All-Terrain#recluse), [Kites](Unit-Guide-—-Hovercraft#kite), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
 # Assimilator
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibarty.png)
@@ -95,5 +100,3 @@
 * Cost:36
 * Health:300
 * Armor type:Light
-
-## Countered by:
