@@ -60,8 +60,6 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Armor type:Armored
 * 
 
-## Countered by:
-
 # Basher
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
@@ -72,6 +70,16 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * 
 
 ## Countered by:
+
+### [Dicer](Unit-Guide-—-Amphibious#dicer), [Razor](Unit-Guide-—-Amphibious#razor), [Mossberg](Unit-Guide-—-All-Terrain#mossberg), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Spas](Unit-Guide-—-Hovercraft#spas), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibriot.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eriottank2.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
 # Sledge
 
@@ -84,6 +92,14 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ## Countered by:
 
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
 # Anvil
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrassault.png)
@@ -95,6 +111,15 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ## Countered by:
 
+### [Spitter](Unit-Guide-—-Amphibious#spitter), [Razor](Unit-Guide-—-Amphibious#razor), [Basher](Unit-Guide-—-All-Terrain#basher), [Sledge](Unit-Guide-—-All-Terrain#sledge), [Crusher](Unit-Guide-—-Hovercraft#crusher), [Droplet](Unit-Guide-—-Hovercraft#droplet)
+
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibrock.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
+
 # Widow
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrshield.png)
@@ -104,5 +129,3 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 * Shield:1000
 * Armor type:Light
 * 
-
-## Countered by:
