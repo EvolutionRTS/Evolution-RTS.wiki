@@ -5,21 +5,21 @@ To be able to defeat your opponent you must know what units have the ability to 
 ###Amphibious factory
 
 * Snake: Dicer, Razor, Recluse, Kite, Crusher
-* Dicer:
-* Razor:  Recluse, Crusher, Sledge?
+* Dicer: Spitter, Razor, Basher, Sledge, Crusher, Droplet
+* Razor:  Recluse, Crusher, Sledge
 * Spitter: snakes, recluse, kites, Dicer, Droplet
 
 ###ATV factory
 
 * Recluse: Dicer, Razor, Mossberg, Kite, Crusher
-* Mossberg: 
+* Mossberg: Spitter, Razor, Basher, Sledge, Crusher, Droplet
 * Basher: snakes, recluse, kites, Spitter, Razor, Droplet
 * Sledge: Snake, Razor, Spitter, Recluse, Basher, Kite, Crusher, Droplet
 
 ###Hovercraft factory:
 
 * Kite: Razor, Recluse, Crusher
-* Spas:
+* Spas: Spitter, Razor, Basher, Sledge, Crusher, Droplet
 * Crusher: Spitter, basher, Droplet
 * Droplet: Snake, Razor, Recluse, 
 
