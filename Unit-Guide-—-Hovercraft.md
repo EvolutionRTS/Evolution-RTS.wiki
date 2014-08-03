@@ -76,7 +76,7 @@
 ### [Snake](Unit-Guide-—-Amphibious#snake), [Razor](Unit-Guide-—-Amphibious#razor), [Recluse](Unit-Guide-—-All-Terrain#recluse), [Kite](Unit-Guide-—-Hovercraft#kite)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibbuggy.png)
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmed.png)
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
 
@@ -88,8 +88,6 @@
 * Health:600
 * Armor type:Light
 
-## Countered by:
-
 # ShadowFury
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eartytank.png)
@@ -97,5 +95,3 @@
 * Cost:36
 * Health:300
 * Armor type:Light
-
-## Countered by:
