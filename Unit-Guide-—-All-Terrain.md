@@ -2,23 +2,21 @@
 
 All of the units in the All Terrain factory can cloak (Including the factory itself).
 
-# The Architect
+# The Architect (Engineer)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrengineer.png)
 
-* Cost:45
-* health:600
-* Armor type:Light
+* Cost: 45 metal
+* Health (Armor type): 600 (Light)
 * Has the ability to construct buildings.
 
-# Recluse
+# Recluse (Raider)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 
-* Cost:22
-* health:250
-* Armor type:Light
-* 
+* Cost: 22 metal
+* Health (Armor type): 250 (Light)
+* Damage vs light/armored/building: 50/25/25 every 0.5 second
 
 ## Countered by:
 
@@ -31,14 +29,16 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eriottank2.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 
-# Mossberg
+# Mossberg (Riot)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
 
-* Cost:27
-* health:400
-* Armor type:Armored
-* 
+* Cost: 27 metal
+* Health (Armor type): 400 (Armored)
+* Can switch between EMP blast and shotgun mode.
+* EMP blast stuns groups of units.
+* Damage vs light/armored/building (shotgun): 750/375/187.5 every 5 second
+* Mossberg is devastating against raiders like Kite, Snake and Recluse, use EMP to stun them so other units can take them out, or switch to shotgun mode to destroy them outright.
 
 ## Countered by:
 
@@ -51,23 +51,21 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Shredder
+# Shredder (Anti air)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterraa.png)
 
-* Cost:26
-* health:600
-* Armor type:Armored
-* 
+* Cost: 26 metal
+* Health (Armor type): 600 (Armored)
+* Damage vs light/armored/building: 132/200/132 every second
 
-# Basher
+# Basher (Anti armor)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
 
-* Cost:29
-* health:500
-* Armor type:Light
-* 
+* Cost: 29 metal
+* Health (Armor type): 500 (Light)
+* Damage vs light/armored/building: 50/200/50 every second
 
 ## Countered by:
 
@@ -81,14 +79,13 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Sledge
+# Sledge (Tank destroyer)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 
-* Cost:34
-* health:650
-* Armor type:Armored
-* 
+* Cost: 34 metal
+* Health (Armor type): 650 (Armored)
+* Damage vs light/armored/building: 100/100/50 every second
 
 ## Countered by:
 
@@ -100,14 +97,13 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Anvil
+# Anvil (Assault)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrassault.png)
 
-* Cost:60
-* health:2000
-* Armor type:Armored
-* 
+* Cost: 60 metal
+* Health (Armor type): 2000 (Armored)
+* Damage vs light/armored/building: 50/50/400 every 2.5 second
 
 ## Countered by:
 
@@ -120,12 +116,11 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Widow
+# Widow (Shield emitter)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrshield.png)
 
-* Cost:28
-* health:500
-* Shield:1000
-* Armor type:Light
-* 
+* Cost: 28 metal
+* Health (Armor type): 500 (Light)
+* Projects a shield with 1000 HP around it.
+* Can cloak nearby units
