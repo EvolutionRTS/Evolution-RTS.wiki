@@ -15,7 +15,7 @@
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
 
 * Cost: 27 metal
-* Health (Armor type): 250 (Light)
+* Health (Armor type): 245 (Light)
 * Damage vs light/armored/building: 45/45/60 every second
 
 ## Countered by:
