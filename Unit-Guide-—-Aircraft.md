@@ -49,11 +49,11 @@ Aircraft can have the ability to be the most destructive units in Evolution RTS 
 * Cost:40
 * Health:540
 * Armor type:Armored
-* The Cardinal is the true reason to keep air superiority and to shake in your boots when an Airscout flies overhead. The Cardinal has the ability to quickly strike at your main base and shatter your most important structures. Make sure that your Cardinals get to their destination by using Koyote support and quickly follow bombing raids with immediate ground encounters to take advantage of their losses in production of units and energy economy.
+* The Kamper is the true reason to keep air superiority and to shake in your boots when an Airscout flies overhead. The Cardinal has the ability to quickly strike at your main base and shatter your most important structures. Make sure that your Cardinals get to their destination by using Koyote support and quickly follow bombing raids with immediate ground encounters to take advantage of their losses in production of units and energy economy.
 
-* The Cardinal has a very long reload so make sure to retreat to safety after a bombing run.
+* The Kamper has a very long reload so make sure to retreat to safety after a bombing run.
 
-* Cardinals don't attack automatically so you'll need to press A and click on your target to make them fire. This is a good thing since it allows you to focus fire on important structures without worrying about your bombers wasting shots on a random lightning rod.
+* Kampers don't attack automatically so you'll need to press A and click on your target to make them fire. This is a good thing since it allows you to focus fire on important structures without worrying about your bombers wasting shots on a random lightning rod.
 
 ### Countered by:
 
