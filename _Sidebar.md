@@ -10,7 +10,7 @@
   * [[Metal|Gameplay-—-Resources#metal]]
   * [[Energy|Gameplay-—-Resources#energy]]
   * [[Storage|Gameplay-—-Resources#storage]]
- * Power
+ * [[Power|Gameplay-—-Power]]
  * Supply
  * [[Giving Orders|Gameplay-—-Giving-Orders]]
 
