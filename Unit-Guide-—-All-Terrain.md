@@ -84,7 +84,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 
 * Cost: 34 metal
-* Health (Armor type): 650 (Armored)
+* Health (Armor type): 595 (Armored)
 * Damage vs light/armored/building: 100/100/50 every second
 
 ## Countered by:
