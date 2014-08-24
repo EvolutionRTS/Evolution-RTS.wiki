@@ -11,7 +11,7 @@
   * [[Energy|Gameplay-—-Resources#energy]]
   * [[Storage|Gameplay-—-Resources#storage]]
  * [[Power|Gameplay-—-Power]]
- * Supply
+ * [[Supply|Gameplay-—-Supply]]
  * [[Giving Orders|Gameplay-—-Giving-Orders]]
 
 ####Strategy
