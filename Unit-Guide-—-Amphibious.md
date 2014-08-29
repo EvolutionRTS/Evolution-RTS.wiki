@@ -16,7 +16,7 @@
 
 * Cost: 18 metal, 1 supply
 * Health (Armor type): 120 (Light)
-* Damage vs light/armored/building: 160/80/80 per second
+* Damage vs light/armored/building: 135/67.5/67.5 per second
 * Snake is used tear down undefended metal extractors quickly, its low cost and high speed allows one to send several Snakes to attack many places at once.
 
 ## Countered by:
@@ -69,7 +69,7 @@
 
 * Cost: 28 metal, 4 supply
 * Health (Armor type): 360 (Light)
-* Damage vs light/armored/building: 140/140/70 per second
+* Damage vs light/armored/building: 125/125/62.5 per second
 * Despite being a tank destroyer, Razor is really just a bigger Snake. It is still better at raiding than attacking directly. Expecting Razors to win you battles could be the last mistake you make.
 
 ## Countered by:
