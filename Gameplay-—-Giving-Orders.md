@@ -37,13 +37,17 @@ If you give an order while holding `Shift` it will get queued up after the order
 ### Making blocks of buildings
 
 When placing a building you can hold `Shift` to place several in a line.
+
 ![](images/building-line.jpg)
 
 Holding `SHIFT` and `ALT` will allow you to queue up a rectangular block of buildings.
+
 ![](images/block-of-buildings.jpg)
 
 Holding `SHIFT` and `CTRL` will allow you to surround a unit with your selected building.
+
 ![](images/building-surround.jpg)
 
 You can change the building spacing with the `Z` and `X` (`Mouse4` and `Mouse5`) keys/buttons.
+
 ![](images/building-spacing.jpg)
