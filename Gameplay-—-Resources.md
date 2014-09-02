@@ -28,7 +28,7 @@ Energy can be obtained via the following methods:
 
 ## Storage
 
-Storage buildings are excellent tools to help buffer your Metal and Energy reserves. WHen your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over your your allies in team games), it it makes a lot of sense to have a large buffer zone for your resources. It can also help with Metal stalling with large construction projects, and more importantly, it can allow you to have much greater staying power in a large battle where your units are using tons of energy in order to keep fighting.
+Storage buildings are excellent tools to help buffer your Metal and Energy reserves. When your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over to your allies in team games), so it makes a lot of sense to have a large buffer zone for your resources. It can also help with Metal stalling with large construction projects, and more importantly, it can allow you to have much greater staying power in a large battle where your units are using tons of energy in order to keep fighting.
 
 Resource storage can be obtained via:
 
