@@ -47,7 +47,7 @@ Towers are very effective at controlling early game raiding and holding position
 
 * Cost: 60 metal
 * Health: 250
-* Projects a shield with 1500 HP around it.
+* Projects a shield with 2000 HP around it.
 * The Kmar shield generator is a decent add-on for a turret. It provides extra protection to the turrets around it, allowing them to repel more attacks without taking any damage.
 
 
