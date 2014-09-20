@@ -105,7 +105,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibarty.png)
 
-* Cost: 36 metal, 10 supply
+* Cost: 36 metal, 5 supply
 * Health (Armor type): 300 (Light)
 * Damage vs light/armored/building: 75/75/300 every 9 second
 * Assimilator is only used when you need to break through a stronghold, it attacks slowly and you are giving your opponents time to prepare for a counter attack as your Assimilators slowly melt through the defenses. Use Spitter instead if your opponents are not so well protected.
