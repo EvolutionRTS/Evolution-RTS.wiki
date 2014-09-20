@@ -14,7 +14,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 
-* Cost: 22 metal
+* Cost: 22 metal, 2 supply
 * Health (Armor type): 245 (Light)
 * Damage vs light/armored/building: 50/25/25 every 0.5 second
 
@@ -33,7 +33,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrriot.png)
 
-* Cost: 27 metal
+* Cost: 27 metal, 3 supply
 * Health (Armor type): 400 (Armored)
 * Can switch between EMP blast and shotgun mode.
 * EMP blast stuns groups of units.
@@ -55,7 +55,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterraa.png)
 
-* Cost: 26 metal
+* Cost: 26 metal, 3 supply
 * Health (Armor type): 600 (Armored)
 * Damage vs light/armored/building: 132/200/132 every second
 
@@ -63,7 +63,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
 
-* Cost: 29 metal
+* Cost: 29 metal, 4 supply
 * Health (Armor type): 500 (Light)
 * Damage vs light/armored/building: 50/200/50 every second
 
@@ -83,7 +83,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrheavy.png)
 
-* Cost: 34 metal
+* Cost: 34 metal, 6 supply
 * Health (Armor type): 595 (Armored)
 * Damage vs light/armored/building: 100/100/50 every second
 
@@ -101,7 +101,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrassault.png)
 
-* Cost: 60 metal
+* Cost: 60 metal, 10 supply
 * Health (Armor type): 2000 (Armored)
 * Damage vs light/armored/building: 50/50/400 every 2.5 second
 * Takes 50% less damage from the Immolator heavy turret.
@@ -121,7 +121,7 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrshield.png)
 
-* Cost: 28 metal
+* Cost: 28 metal, 5 supply
 * Health (Armor type): 500 (Light)
 * Projects a shield with 1500 HP around it.
 * Can cloak nearby units.
