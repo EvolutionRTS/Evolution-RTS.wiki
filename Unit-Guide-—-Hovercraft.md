@@ -14,7 +14,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
 
-* Cost: 27 metal
+* Cost: 27 metal, 3 supply
 * Health (Armor type): 245 (Light)
 * Damage vs light/armored/building: 45/45/60 every second
 
@@ -34,7 +34,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eriottank2.png)
 
-* Cost: 25 metal
+* Cost: 25 metal, 3 supply
 * Health (Armor type): 300 (Armored)
 * Can switch between EMP blast and shotgun mode.
 * EMP blast stuns groups of units.
@@ -56,7 +56,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 
-* Cost: 29 metal
+* Cost: 29 metal, 4 supply
 * Health (Armor type): 375 (Armored)
 * Damage vs light/armored/building: 150/150/50 every second
 
@@ -73,7 +73,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-* Cost: 32 metal
+* Cost: 32 metal, 7 supply
 * Health (Armor type): 320 (Light)
 * Damage vs light/armored/building: 150/150/75 every 3 second
 
@@ -90,7 +90,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eaatank.png)
 
-* Cost: 28 metal
+* Cost: 28 metal, 5 supply
 * Health (Armor type): 600 (Light)
 * Damage vs light/armored/building: 280/420/280 every 4 second
 
@@ -98,7 +98,7 @@
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eartytank.png)
 
-* Cost: 36 metal
+* Cost: 36 metal, 5 supply
 * Health (Armor type): 300 (Light)
 * Can switch between normal and saturation mode.
 * Damage vs light/armored/building (normal): 50/50/200 every 5 second
