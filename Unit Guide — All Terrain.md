@@ -51,14 +51,6 @@ All of the units in the All Terrain factory can cloak (Including the factory its
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Shredder (Anti air)
-
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterraa.png)
-
-* Cost: 26 metal, 3 supply
-* Health (Armor type): 600 (Armored)
-* Damage vs light/armored/building: 132/200/132 every second
-
 # Basher (Anti armor)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrmed.png)
