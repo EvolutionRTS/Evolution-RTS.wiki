@@ -53,16 +53,6 @@
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eheavytank3.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/emissiletank.png)
 
-# Ikinz (Anti air)
-
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibaa.png)
-
-* Cost: 24 metal, 2 supply
-* Health (Armor type): 340 (Light)
-* Damage vs light/armored/building: 300/150/150 per second
-* Fires at air units only.
-* The damage output of Ikinz may seem impressive, but that is only for light air units. Against armored air units like Wildcat and Cardinal, Ikinz only does mediocre damage, adding that it misses often, Ikinz is arguably the worst anti air unit in game.
-
 # Razor (Tank destroyer)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eamphibmedtank.png)
