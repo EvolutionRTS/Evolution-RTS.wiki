@@ -86,14 +86,6 @@
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eallterrlight.png)
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
 
-# Paladin (Anti air)
-
-![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eaatank.png)
-
-* Cost: 28 metal, 5 supply
-* Health (Armor type): 600 (Light)
-* Damage vs light/armored/building: 280/420/280 every 4 second
-
 # ShadowFury (Artillery)
 
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eartytank.png)
