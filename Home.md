@@ -13,13 +13,13 @@ H-Bots added!
 
 # Notices
 
-## In progress:
+### In progress:
 Bug fixes! (switching weapons causing issues, etc)
 
 New lobby!
 
-## Planning:
+### Planning:
 New units and maps!
 
-## Far future:
+### Far future:
 Weekly events!
