@@ -6,5 +6,6 @@
  * [[Quick Command Reference|How-to-Play:-Command-Reference]]
 
     ## Gameplay
+     * [[Control Points|How-to-Play:Gameplay:-Control-Points]]
      * [[Resources|How-to-Play:Gameplay:-Resources]]
      * [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]]
