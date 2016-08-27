@@ -1,5 +1,0 @@
-Expanding is building metal extractors (mex). The fastest way to get your economy going is by building 7 metal extractors, a factory, the required generators for raiders, then proceeding to build metal extractors and raiders as fast as you can. If you spend metal on anything other than the production of more metal at the beginning of the game you are severely limiting your production towards the middle of the game.
-
-However, defending the mex is as important as building them. Every mex that you build must last 40 seconds to pay for itself. This means that the metal extractors that are closer to the line of battle probably aren't worth taking because you will just be losing more metal than you gained unless you truly think that you can protect it.
-
-Choke points are also important in your expansion. By expanding up to a choke point and then putting a light defense at that point consisting of a couple turrets can massively enhance your ability to fight because you can then focus all of your units at a different point in the map and not allowing your opponent to move enough units towards your defense to take it out without giving up their own ground.
