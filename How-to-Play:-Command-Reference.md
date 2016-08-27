@@ -19,7 +19,7 @@
 </tr>
 <tr>
  <th>L</th>
- <td>Toggles LOS view</td>
+ <td>Toggles Line Of Sight view</td>
 </tr>
 <tr>
  <th>SHIFT <br><small>+ (Mouse 1 or 2)</small></th>
