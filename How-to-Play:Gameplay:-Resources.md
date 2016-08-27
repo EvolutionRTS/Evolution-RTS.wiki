@@ -4,7 +4,7 @@ Metal is used solely for construction projects, whether you are trying to build 
 
 Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
 
-You can supplement your metal and energy income by reclaiming Energy Cores.
+You can supplement your metal and energy income by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
 
 # Energy
 
