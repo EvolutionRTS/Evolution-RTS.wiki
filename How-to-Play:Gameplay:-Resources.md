@@ -1,6 +1,8 @@
 # Metal
 
-Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total. If your metal is equal to the metal storage, metal income will be ignored, wasting potential resources. Metal storage can be increased by building Supply Depots. Generally, too much metal storage can be a waste of resources because a good macro manager can usually keep metal consumption higher than metal income.
+Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
+
+If your available metal is equal to your maximum metal storage amount, metal income will be ignored, wasting potential resources. However, if you have allies a percentage is spilled over to them, providing that they aren't maxed out as well. Metal storage can be increased by building Supply Depots.
 
 You can supplement your metal and energy income by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
 
