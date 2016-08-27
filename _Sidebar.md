@@ -1,6 +1,7 @@
 [[Home]]
 
 **How to Play**
+
 [[Using Selections|How-to-Play:-Using-Selections]]
 
 [[Giving Orders|How-to-Play:-Giving-Orders]]
