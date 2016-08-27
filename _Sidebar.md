@@ -7,4 +7,4 @@
  * [[Quick Command Reference|How-to-Play:-Command-Reference]]
 
     **Gameplay**
-     * [[Resources|How-to-Play:Gameplay: Resources]]
+     * [[Resources|How-to-Play:Gameplay:-Resources]]
