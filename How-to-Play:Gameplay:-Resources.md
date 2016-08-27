@@ -1,8 +1,6 @@
 # Metal
 
-Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster.
-
-Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
+Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total. If your metal is equal to the metal storage, metal income will be ignored, wasting potential resources. Metal storage can be increased by building Supply Depots. Generally, too much metal storage can be a waste of resources because a good macro manager can usually keep metal consumption higher than metal income.
 
 You can supplement your metal and energy income by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
 
@@ -10,8 +8,7 @@ You can supplement your metal and energy income by reclaiming [[Energy Cores|How
 
 Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, Cloaking, etc.
 
-Energy is extremely important. The same buildings that provide energy also provide you with Power. The most basic reasons of why energy is so important is the fact that your units require it in order to fire their weapons. As a result, if you get in the middle of a battle and run out of energy, your units will no longer be able to fire, and that might not only cost you the battle, it might also cost you the game!
-
+Energy is extremely important. The same buildings that provide energy also provide you with Power. The most basic reasons of why energy is so important is the fact that your units require it in order to fire their weapons. As a result, if you get in the middle of a battle and run out of energy, your units will no longer be able to fire, and that might not only cost you the battle, it might also cost you the game! Energy income is determined by how many of these generators are built. If energy is equal to the energy storage, the energy from the energy income is wasted, similar to metal storage mechanics. Energy storage can be supplemented with Supply Depots. Energy storage is arguably as important or even more important than energy generation because energy is generally consumed in large bursts during battles or nuke launches as opposed to in a slow, gradual but consistent fashion like metal consumption, meaning that in peace time a high energy income is not useful.
 Energy can be obtained via the following methods:
 
 Basic Generator
