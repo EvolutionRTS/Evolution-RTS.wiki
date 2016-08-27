@@ -25,7 +25,7 @@ Power is used by factories to unlock attack units, it is provided by the same bu
 
 ## Note:
 
-* Geothermal Generators can only be placed on spots that have smoke coming out of it, you can find these spots easier if you try to place a Geothermal Generator. If you can place a Geothermal Generator near your start position, it is a good idea to build it rather than Basic Generators as you get to start with most units unlocked.
+* Geothermal Generators can only be placed on spots that have smoke coming out of it, you can find these spots easier if you click on a Geothermal Generator in the build menu. Geothermal spots will be highlighted on the minimap with a yellow X and on the map itself with a very tall yellow column. If you can place a Geothermal Generator near your start position, it is a good idea to build it rather than Basic Generators as you get to start with most units unlocked.
 
 # Supply
 
