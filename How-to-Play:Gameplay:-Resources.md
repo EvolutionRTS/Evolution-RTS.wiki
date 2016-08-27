@@ -1,8 +1,4 @@
-# Overview
-
-There are two main resources in the game, Metal and Energy. Each individual resource is crucial in it's own way and each resource is used for different purposes.
-
-## Metal
+# Metal
 
 Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster.
 
@@ -10,7 +6,7 @@ Metal income is predetermined by how far the game has progressed. You start with
 
 You can supplement your metal and energy income by reclaiming Energy Cores.
 
-## Energy
+# Energy
 
 Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, Cloaking, etc.
 
@@ -23,15 +19,15 @@ Medium Generator
 Geothermal Generator
 Advanced Generator
 
-# Overview
+# Power
 
 Power is used by factories to unlock attack units, it is provided by the same buildings that produce Energy. They are the Basic/Medium/Geothermal/Advanced Generators. Generators give Power to factories anywhere on the map and thusly can be placed anywhere.
 
-### Note:
+## Note:
 
 * Geothermal Generators can only be placed on spots that have smoke coming out of it, you can find these spots easier if you try to place a Geothermal Generator. If you can place a Geothermal Generator near your start position, it is a good idea to build it rather than Basic Generators as you get to start with most units unlocked.
 
-## Supply
+# Supply
 
 Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Metal and Energy maximum reserves by +25/+25 per Depot.
 
