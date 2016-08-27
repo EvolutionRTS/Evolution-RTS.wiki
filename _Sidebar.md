@@ -7,3 +7,4 @@
 
     ## Gameplay
      * [[Resources|How-to-Play:Gameplay:-Resources]]
+     * [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]]
