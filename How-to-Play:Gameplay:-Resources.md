@@ -1,3 +1,7 @@
+# How to Play: Resources (10 minute video)
+
+[![How to Play: Resources](https://i.imgur.com/rbFpN4F.png)](https://youtu.be/s4fwfVJcLIo "How to Play: Resources")
+
 # Metal
 
 Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
