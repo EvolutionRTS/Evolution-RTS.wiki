@@ -1,7 +1,7 @@
 Welcome to the Evolution-RTS wiki! 
 This is the largest source of information on Evolution RTS currently out there. You can find tutorials, tips and tricks, and help out there!
 
-## How to play Evolution RTS (6 Minutes)
+## How to play Evolution RTS (6 Minute Video)
 
 [![How to Play Evolution RTS Crash Course video](http://i.imgur.com/5bSd4PX.jpg)](https://youtu.be/irQlZzQxfBQ "How to Play Evolution RTS Crash Course video")
 
