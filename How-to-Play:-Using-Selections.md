@@ -1,3 +1,6 @@
+# Selections and Unit Groups
+[![How to Play: Selections and Unit Groups](https://i.imgur.com/QbZIc0u.png)](https://youtu.be/L0FT9u-1yT8 "How to Play: Selections and Unit Groups")
+
 # Selecting/Deselecting Units
 Unless you have issued a pending command, left-clicking(Mouse Button 1) a unit will clear the current selection and select the left-clicked unit, if a spot with no valid selection is clicked(empty space, ground, unowned units), the current selection will be cleared. Left-clicking and dragging will draw a box, any units within this box will be selected when you release the mouse button.
 
