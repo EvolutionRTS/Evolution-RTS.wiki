@@ -1,4 +1,4 @@
-![](images/energy-core.jpg)
+[![How to Play: Energy Cores](https://i.imgur.com/6lyaYR2.png)](https://youtu.be/Feh9lwA8AFI "How to Play: Energy Cores")
 
 Energy cores are tiny cylinders left by units when they die. There are two ways to utilize them:
 
