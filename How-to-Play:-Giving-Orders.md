@@ -1,3 +1,6 @@
+# How to Play: Issuing Orders and Building Structures/Units (31 minute video)
+[![How to Play: Issuing Orders and Building Structures/Units](https://i.imgur.com/Wd7C8W9.png)](https://www.youtube.com/watch?v=ouUUqbipTgU "How to Play: Issuing Orders and Building Structures/Units")
+
 # Issuing Orders/Building
 ## Left Mouse Control (Mouse 1)
 As covered in Selecting/Deselecting Units, left clicking is the primary control for selecting units. If a pending order is issued using the menu that appears on the left side of the screen or using a Hotkey, the mouse pointer will change to a symbol representing this action. If there is a pending order and you left click on a valid target for the action the selcted units will perform this action on that target, otherwise the units will "do their best" to perform the action, which could mean just cancelling the Order.
