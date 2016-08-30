@@ -1,4 +1,4 @@
-# Selections and Unit Groups
+# Selections and Unit Groups (7 minute video)
 [![How to Play: Selections and Unit Groups](https://i.imgur.com/QbZIc0u.png)](https://youtu.be/L0FT9u-1yT8 "How to Play: Selections and Unit Groups")
 
 # Selecting/Deselecting Units
