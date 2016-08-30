@@ -1,5 +1,7 @@
+# How to Play: Energy Cores (4 minute video)
 [![How to Play: Energy Cores](https://i.imgur.com/6lyaYR2.png)](https://youtu.be/Feh9lwA8AFI "How to Play: Energy Cores")
 
+#Energy Cores
 Energy cores are tiny cylinders left by units when they die. There are two ways to utilize them:
 
 1. Move an engineer close to them and they'll get converted into MidKnights — tiny drones that are useful for scouting and minor harassment.
