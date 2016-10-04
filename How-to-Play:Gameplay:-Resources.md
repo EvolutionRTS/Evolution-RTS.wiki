@@ -27,9 +27,9 @@ Medium Generator
 Geothermal Generator
 Advanced Generator
 
-# Power
+# Generators
 
-Power is used by factories to unlock attack units, it is provided by the same buildings that produce Energy. They are the Basic/Medium/Geothermal/Advanced Generators. Generators give Power to factories anywhere on the map and thusly can be placed anywhere.
+Generators is used by factories to unlock attack units, it is provided by the same buildings that produce Energy. They are the Basic/Medium/Geothermal/Advanced Generators. Generators give Power to factories anywhere on the map and thusly can be placed anywhere.
 
 ## Note:
 
