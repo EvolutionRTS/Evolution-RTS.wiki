@@ -1,5 +1,5 @@
 Welcome to the Evolution-RTS wiki! 
-This is the largest source of information on Evolution RTS currently out there. You can find tutorials, tips and tricks, and help out there!
+This is where you can find out more about the game and how to play it!
 
 ## How to play Evolution RTS (6 Minute Video)
 
