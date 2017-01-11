@@ -21,6 +21,7 @@ This unit is an all around balanced unit. It deals good damage towards both heav
 ### Recluse
 This unit is a light armored raider. The Recluse can move at much faster speeds than the rest of the other All Terrain units. It is good against light armored units such as other raiders. It can also deal considerably high damage against just about anything when paired in a group of 7 or more of its kind.
 
-### Riot
+### Mossberg
+This unit is a riot unit. The Mossberg is built as a "crowd control" kind of unit. It uses its EMP to disable enemy units that are hit and in it's AOE. This temporarily disables the unit giving you the chance to bring in another attack unit to destroy them. All riot units are also equipped with a "shotgun". This weapon deals considerable damage to other light armored units though it is not able to utilize it's EMP when in shotgun mode.
 
 ### Shield
