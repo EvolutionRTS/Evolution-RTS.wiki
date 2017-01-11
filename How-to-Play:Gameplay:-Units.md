@@ -15,9 +15,11 @@ This is the all terrain engineer. This can build factories and other forms of de
 ### Sledge
 This unit is a tank destroyer. This means that it can go up against heavily armored units such as an Anarchid or an Anvil. This unit can quickly dispatch heavy units but is weak when it faces smaller units such as raiders. It is best paired with several other units.
 
-### Medium
+### Basher
+This unit is an all around balanced unit. It deals good damage towards both heavy and light armored units though it works better against lightly armored units such as raiders. When paired with a sledge and several other units such as itself, it can be a menace when fighting against enemy units.
 
-### Light
+### Recluse
+This unit is a light armored raider. The Recluse can move at much faster speeds than the rest of the other All Terrain units. It is good against light armored units such as other raiders. It can also deal considerably high damage against just about anything when paired in a group of 7 or more of its kind.
 
 ### Riot
 
