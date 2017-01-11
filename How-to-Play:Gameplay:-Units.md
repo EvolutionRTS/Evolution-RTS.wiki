@@ -26,3 +26,31 @@ This unit is a riot unit. The Mossberg is built as a "crowd control" kind of uni
 
 ### Widow
 The Widow is a small portable shield generator unit. It is able to protect several other units in its shield. It is recommended to bring other attack units with it as the Widow itself has no defencive capabilities. The Widow is also equipped with a small cloaking generator which can hide other small units with it even if that unit may not have the option to cloak itself. Widows can also link up with other shield generators such as Kmars and the anti nuke systems to share their shielding power and increase their strength.
+
+## Amphibious
+
+### Leveler
+
+
+### Snake
+
+
+### The Developer
+
+
+### Assimilator
+
+
+### Ikinz
+
+
+### Razor
+
+
+### Dicer
+
+
+### Spitter
+
+
+### Lurker
