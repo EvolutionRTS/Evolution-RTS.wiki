@@ -10,8 +10,10 @@ This endgame unit has very high health and damage. It's downside is that it is n
 This unit is a heavy attack unit similar to the Anarchid but is able to attack units and buildings alike. It deals quite heavy damage towards buildings and heavy armored units. It's weakness however is groups of raiders which can quickly swarm and overwhelm the Anvil. It is best used when paired with several other units to work alongside with it.
 
 ### The Architect
+This is the all terrain engineer. This can build factories and other forms of defence. This unit can also pick up energy cores and convert them in Midknight attack ships.
 
-### Heavy
+### Sledge
+This unit is a tank destroyer. This means that it can go up against heavily armored units such as an Anarchid or an Anvil. This unit can quickly dispatch heavy units but is weak when it faces smaller units such as raiders. It is best paired with several other units.
 
 ### Medium
 
