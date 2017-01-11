@@ -57,3 +57,5 @@ The Dicer is the amphibious riot unit. The Dicer is built as a "crowd control" k
 The Spitter is a long range missile support unit. It is good against bases and heavy units. It is not well suited for attacking small units such as raider though.
 
 ### Lurker
+
+# Hover Tanks
