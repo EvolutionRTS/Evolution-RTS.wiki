@@ -28,6 +28,7 @@ This unit is a riot unit. The Mossberg is built as a "crowd control" kind of uni
 The Widow is a small portable shield generator unit. It is able to protect several other units in its shield. It is recommended to bring other attack units with it as the Widow itself has no defencive capabilities. The Widow is also equipped with a small cloaking generator which can hide other small units with it even if that unit may not have the option to cloak itself. Widows can also link up with other shield generators such as Kmars and the anti nuke systems to share their shielding power and increase their strength.
 
 ## Amphibious
+Amphibious units are able to move freely underwater and shoot from underwater as other units are not able to do this. They are formidable foes when fighting on a map that is primarily underwater. They are also some of the fastest land units in the game.
 
 ### Leveler
  This is an endgame unit that can only attack other units. It deals high damage against both lightly armored and heavily armored units. This unit is best paired with other levelers and Anarchids to deal maximum damage against the enemy's base.
@@ -48,6 +49,7 @@ The Assimilator is a long range laser support unit. It has a very long range of 
 
 
 ### Dicer
+The Dicer is the amphibious riot unit. The Dicer is built as a "crowd control" kind of unit. It uses its EMP to disable enemy units that are hit and in it's AOE. This temporarily disables the unit giving you the chance to bring in another attack unit to destroy them. All riot units are also equipped with a "shotgun". This weapon deals considerable damage to other light armored units though it is not able to utilize it's EMP when in shotgun mode.
 
 
 ### Spitter
