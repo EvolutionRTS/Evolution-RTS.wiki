@@ -39,7 +39,7 @@ This is the amphibious raider unit. When paired in a group of 10 or more units l
 The Developer is the engineer unit for the Amphibious factories. This unit can build factories and other forms of defence. This unit can also pick up energy cores and convert them in Mid-knight attack ships.
 
 ### Assimilator
-
+The Assimilator is a long range laser support unit. It has a very long range of attack and fires a laser beam at the enemy. The Assimilator is good against enemy bases and heavy units from afar. They will be quickly overrun if they are used against light units such as raiders as the Assimilator can sometimes miss if the enemy is moving to quickly for it.
 
 ### Ikinz
 
