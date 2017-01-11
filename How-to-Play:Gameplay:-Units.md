@@ -1,4 +1,5 @@
 # Unit Types
+These are the different types of units and what they can do in Evolution RTS. Use this knowledge wisely as it can help you defeat your enemy while in battle.
 
 ## All Terrain
 Spider-like units that have the ability to move to just about anywhere no matter the terrain. This unit cannot fire while underwater. However, they have quite high health and that makes them a formidable foe in large numbers. All Terrain units are able to cloak and stay hidden. However radar can reveal them to enemy units. Also, when cloaked units fire, it will uncloak them revealing them to the enemy.
