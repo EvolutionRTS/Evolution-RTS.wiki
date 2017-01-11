@@ -1,7 +1,7 @@
 # Unit Types
 
 ## All Terrain
-Spider-like units that have the ability to move to just about anywhere no matter the terrain. This unit cannot fire while underwater. However, they have quite high health and that makes them a formidable foe in large numbers.
+Spider-like units that have the ability to move to just about anywhere no matter the terrain. This unit cannot fire while underwater. However, they have quite high health and that makes them a formidable foe in large numbers. All Terrain units are able to cloak and stay hidden. However radar can reveal them to enemy units. Also, when cloaked units fire, it will uncloak them revealing them to the enemy.
 
 ### Anarchid
 This endgame unit has very high health and damage. It's downside is that it is not able to attack units. This unit is meant to attack buildings and take down enemy defences. When paired with multiple other attack units while attacking a base, this can make for a very powerful unit and an easy take down of the enemy base.
@@ -24,4 +24,5 @@ This unit is a light armored raider. The Recluse can move at much faster speeds 
 ### Mossberg
 This unit is a riot unit. The Mossberg is built as a "crowd control" kind of unit. It uses its EMP to disable enemy units that are hit and in it's AOE. This temporarily disables the unit giving you the chance to bring in another attack unit to destroy them. All riot units are also equipped with a "shotgun". This weapon deals considerable damage to other light armored units though it is not able to utilize it's EMP when in shotgun mode.
 
-### Shield
+### Widow
+The Widow is a small portable shield generator unit. It is able to protect several other units in its shield. It is recommended to bring other attack units with it as the Widow itself has no defencive capabilities. The Widow is also equipped with a small cloaking generator which can hide other small units with it even if that unit may not have the option to cloak itself. Widows can also link up with other shield generators such as Kmars and the anti nuke systems to share their shielding power and increase their strength.
