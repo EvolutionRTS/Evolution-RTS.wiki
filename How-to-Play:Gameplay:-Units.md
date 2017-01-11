@@ -51,6 +51,6 @@ The Assimilator is a long range laser support unit. It has a very long range of 
 
 
 ### Spitter
-
+The Spitter is a long range missile support unit. It is good against bases and heavy units. It is not well suited for attacking small units such as raider though.
 
 ### Lurker
