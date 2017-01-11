@@ -30,10 +30,10 @@ The Widow is a small portable shield generator unit. It is able to protect sever
 ## Amphibious
 
 ### Leveler
-
+ This is an endgame unit that can only attack other units. It deals high damage against both lightly armored and heavily armored units. This unit is best paired with other levelers and Anarchids to deal maximum damage against the enemy's base.
 
 ### Snake
-
+This is the amphibious raider unit. When paired in a group of 10 or more units like it, it can wreak havoc on any base in very small amounts of time. It costs very little to build and you can quickly build up a small army to take out the enemy in the early game. It's weakness however is if the enemy uses light armor destroyer units or lightning rod towers as they will quickly wipe out your army if you do not have contingents for that. One way to get past the light armor destroyers is to have several hundreds of them at a time which will wipe out just about everything.
 
 ### The Developer
 
