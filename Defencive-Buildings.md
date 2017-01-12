@@ -14,4 +14,4 @@ Lobbers are long range turrets that can only target buildings. This turret canno
 # Defencive Buildings
 
 ## Protector
-The protecto
+The protector is an anti nuke shield. When fully charged, the shield can stop a nuclear missile and protect you from a devastating blow to your base. They can also connect to other shields such as [Widows](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#widow) and Kmars to share their energy and increase their power.
