@@ -9,4 +9,4 @@
      * [[Control Points|How-to-Play:Gameplay:-Control-Points]]
      * [[Resources|How-to-Play:Gameplay:-Resources]]
      * [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]]
-     * [[Units|How-to-Play:Gameplay: -Units]]
+     * [[Units|How-to-Play:Gameplay:-Units]]
