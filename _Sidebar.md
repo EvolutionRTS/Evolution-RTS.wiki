@@ -10,3 +10,4 @@
      * [[Resources|How-to-Play:Gameplay:-Resources]]
      * [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]]
      * [[Unit Guide|How-to-Play:Gameplay:-Unit-Guide]]
+          * [[Buildings|How-to-Play:Gameplay:Unit-Guide:-Buildings]]
