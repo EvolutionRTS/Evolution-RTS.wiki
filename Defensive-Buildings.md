@@ -1,4 +1,4 @@
-# Offencive Buildings
+# Offensive Buildings
 
 ## Immolator
 Immolators are turrets that deal high damage towards enemy units that are heavily armored. They will still do fine against lightly armored units yet, because of their slower fire rate, they can be quickly overwhelmed by large groups of units. Immolators are built to deal with units such as [Sledges](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#sledge) and [Levelers](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#leveler) because of their armor type.
@@ -11,7 +11,7 @@ Lobbers are long range turrets that can only target buildings. This turret canno
 
 ## Rooter
 
-# Defencive Buildings
+# Defensive Buildings
 
 ## Protector
 The protector is an anti nuke shield. When fully charged, the shield can stop a nuclear missile and protect you from a devastating blow to your base. They can also connect to other shields such as [Widows](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#widow) and Kmars to share their energy and increase their power.
