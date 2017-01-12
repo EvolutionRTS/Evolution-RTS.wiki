@@ -3,4 +3,7 @@ Immolators are turrets that deal high damage towards enemy units that are heavil
 
 ## Lightning Rod
 
-## 
+
+## Lobber
+
+## Rooter
