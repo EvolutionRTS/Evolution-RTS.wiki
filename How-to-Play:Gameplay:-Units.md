@@ -2,7 +2,7 @@
 These are the different types of units and what they can do in Evolution RTS. Use this knowledge wisely as it can help you defeat your enemy while in battle.
 
 ## All Terrain
-Spider-like units that have the ability to move to just about anywhere no matter the terrain. This unit cannot fire while underwater. However, they have quite high health and that makes them a formidable foe in large numbers. All Terrain units are able to cloak and stay hidden. However radar can reveal them to enemy units. Also, when cloaked units fire, it will uncloak them revealing them to the enemy.
+Spider-like units that have the ability to move to just about anywhere no matter the terrain, except water. These units cannot fire at units that are underwater. However, they have quite high health and that makes them a formidable foe in large numbers. All Terrain units are able to cloak and stay hidden. However radar can reveal them to enemy units if/when they move. Additionally, when cloaked units fire, they will become uncloaked, revealing themselves to the enemy.
 
 ### Anarchid
 This endgame unit has very high health and damage. It's downside is that it is not able to attack units. This unit is meant to attack buildings and take down enemy defences. When paired with multiple other attack units while attacking a base, this can make for a very powerful unit and an easy take down of the enemy base.
