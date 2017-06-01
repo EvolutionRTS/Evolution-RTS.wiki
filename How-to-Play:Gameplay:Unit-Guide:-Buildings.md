@@ -1,7 +1,7 @@
 # Offensive Buildings
 
 ## Lobber
-Lobbers are long range turrets that can only target buildings. This turret cannot automatically target buildings and must have the target manually selected. Lobbers are great for taking down anti-nuke shields as you can use them to target the shield and drain its power quite rapidly allowing for your nuclear missile to get through and hit it's target.
+Lobbers are long range turrets. They are great for taking down anti-nuke shields as you can use them to target the shield and drain its power quite rapidly allowing for your nuclear missile to get through and hit it's target, or you can use it for dealing nice AoE damage to large groups of units.
 
 # Defensive Buildings
 
@@ -15,3 +15,4 @@ Lightning Rods are turrets that deal lower damage than their Immolator counterpa
 The protector is an anti nuke shield. When fully charged, the shield can stop a nuclear missile and protect you from a devastating blow to your base. They can also connect to other shields such as [Widows](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#widow) and Kmars to share their energy and increase their power.
 
 ## Rooter
+Rooter is an Anti-Amphibious torpedo launcher. It can easily kill anything that is hidden underwater where most of weapons can't hit.
