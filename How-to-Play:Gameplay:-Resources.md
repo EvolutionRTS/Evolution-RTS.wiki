@@ -2,6 +2,16 @@
 
 [![How to Play: Resources](https://i.imgur.com/rbFpN4F.png)](https://youtu.be/s4fwfVJcLIo "How to Play: Resources")
 
+# Technology and Upgrades
+
+There are multiple technology and upgrade levels in Evolution RTS. It is important to note that tech and upgrades are not linked. It is perfectly possible to have Tech 0 units are Mark IV upgrade levels (although it would be inadvisable to do so). Tech 0 Is provided by your Overseer. This will allow you to build the most basic structures and units. Further technology advances can be obtained by building a Tech Facility. The Tech Facility will provide Tech 1 once it is built. It can further be upgraded to provide Tech 2 and Tech 3. Higher tech will allow you to build more advanced structures and units.
+
+## Upgrades
+
+Upgrades are independent of Technology level. The Overseer and Unit Factories can be upgraded by clicking the relevant buttons on the orders menu when those units are selected. The overseer can be upgraded into a variety of forms. Some will provide a large cloak of invisibility to anything in the area, others will provide shielding in a large area.
+
+Factories can be upgraded all the way to Mark IV. This gives your units faster firing rates, more armor and more damage. A Mark IV army will obliterate a Mark I army quite quickly. It should be noted that the higher upgrade level, the mroe energy will be consumed while firing, so make sure to keep your energy production on pace to supply your army.
+
 # Metal
 
 Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
