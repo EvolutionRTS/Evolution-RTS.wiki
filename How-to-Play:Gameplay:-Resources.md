@@ -29,16 +29,20 @@ Advanced Generator
 
 # Generators
 
-Generators is used by factories to unlock attack units, it is provided by the same buildings that produce Energy. They are the Basic/Medium/Geothermal/Advanced Generators. Generators give Power to factories anywhere on the map and thusly can be placed anywhere.
+Generators provide energy for your army to operate effectively. Every time a unit fires a weapon, energy is used to create the projectile. All units draw energy form your energy reserves in order to make this happen. If your reserves are empty, your units will not fire. This fact alone makes generators the single most important units in the game. Energy is also used for powering shields and other utility purposes. The available generators are the Resource Node/Basic/Medium/Geothermal/Advanced Generators. 
 
-## Note:
+## Resource Node Generators (RNG)
 
-* Geothermal Generators can only be placed on spots that have smoke coming out of it, you can find these spots easier if you click on a Geothermal Generator in the build menu. Geothermal spots will be highlighted on the minimap with a yellow X and on the map itself with a very tall yellow column. If you can place a Geothermal Generator near your start position, it is a good idea to build it rather than Basic Generators as you get to start with most units unlocked.
+Resource Node Generators can only be placed on Resource Nodes that are distributed throughout the map. Resource Nodes will produce a varying amount of energy based upon how resource rich the node happens to be. Resource Node Generators are generally more cost effective than any other generators (save for Geothermal Generators), however, the fact that resource nodes can be in dangerous areas should give you pause as to whether it would be more cost effective to use an RNG or a regular Generator.
+
+## Geothermal Generators
+
+Geothermal Generators can only be placed on spots that have smoke coming out of it, you can find these spots easier if you click on a Geothermal Generator in the build menu. Geothermal spots will be highlighted on the minimap with a yellow X and on the map itself with a very tall yellow column. If you can place a Geothermal Generator near your start position, it is a good idea to build it rather than Basic Generators as you get to start with most units unlocked.
 
 # Supply
 
-Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Metal and Energy maximum reserves by +25/+25 per Depot.
+Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Energy maximum reserves by +25/+25 per Depot.
 
-In addition to increasing your army supply limit, Supply Depots are excellent tools to help buffer your Metal and Energy reserves. When your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over to your allies in team games), so it makes a lot of sense to have a large buffer zone for your resources. It can also help with Metal stalling with large construction projects, and more importantly, it can allow you to have much greater staying power in a large battles where your units are using tons of energy in order to keep fighting.
+In addition to increasing your army supply limit, Supply Depots are excellent tools to help buffer your Energy reserves. When your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over to your allies in team games), so it makes a lot of sense to have a large buffer zone for your resources. It can allow you to have much greater staying power in a large battles where your units are using tons of energy in order to keep fighting.
 
 Increased supply and resource storage can be obtained via the Supply Depot building.
