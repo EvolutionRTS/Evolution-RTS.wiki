@@ -1,6 +1,6 @@
 # How to Play: Resources (10 minute video)
 
-[![How to Play: Resources](https://i.imgur.com/rbFpN4F.png)](https://youtu.be/s4fwfVJcLIo "How to Play: Resources")
+[![How to Play: Resources](https://i.imgur.com/rbFpN4F.png)](https://youtu.be/Add6hE894-w "How to Play: Resources")
 
 # Technology and Upgrades
 
