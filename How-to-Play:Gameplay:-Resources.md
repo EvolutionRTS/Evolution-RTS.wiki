@@ -45,7 +45,7 @@ Geothermal Generators can only be placed on spots that have smoke coming out of 
 
 # Supply
 
-Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Energy maximum reserves by +25/+25 per Depot.
+Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Energy maximum reserves by +25 per Depot.
 
 In addition to increasing your army supply limit, Supply Depots are excellent tools to help buffer your Energy reserves. When your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over to your allies in team games), so it makes a lot of sense to have a large buffer zone for your resources. It can allow you to have much greater staying power in a large battles where your units are using tons of energy in order to keep fighting.
 
