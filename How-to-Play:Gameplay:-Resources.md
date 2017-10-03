@@ -10,19 +10,18 @@ There are multiple technology and upgrade levels in Evolution RTS. It is importa
 
 Upgrades are independent of Technology level. The Overseer and Unit Factories can be upgraded by clicking the relevant buttons on the orders menu when those units are selected. The overseer can be upgraded into a variety of forms. Some will provide a large cloak of invisibility to anything in the area, others will provide shielding in a large area.
 
-Factories can be upgraded all the way to Mark IV. This gives your units faster firing rates, more armor and more damage. A Mark IV army will obliterate a Mark I army quite quickly. It should be noted that the higher upgrade level, the mroe energy will be consumed while firing, so make sure to keep your energy production on pace to supply your army.
+Factories can be upgraded all the way to Mark IV. This gives your units faster firing rates, more armor and more damage. A Mark IV army will obliterate a Mark I army quite quickly. It should be noted that the higher upgrade level, the more energy will be consumed while firing, so make sure to keep your energy production on pace to supply your army.
 
 # Metal
 
-Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. Metal income is predetermined by how far the game has progressed. You start with +3 metal income which increases by +3 every 2.5 minutes until it caps at +15 total.
+Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. You start out with a 1 metal income, and you need to build mexes to increase this income. Mex spot can be found all through out a map, and the best way to build mexes is by using the "Area Mex" button, which is on your Overseer and Lifter.
 
-If your available metal is equal to your maximum metal storage amount, metal income will be ignored, wasting potential resources. However, if you have allies a percentage is spilled over to them, providing that they aren't maxed out as well. Metal storage can be increased by building Supply Depots.
-
-You can supplement your metal and energy income by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
+If your available metal is equal to your maximum metal storage amount, metal income will be ignored, wasting potential resources. However, if you have allies a percentage is spilled over to them, providing that they aren't maxed out as well. 
+You can supplement your metal and by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
 
 # Energy
 
-Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, Cloaking, etc.
+Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, and Cloaking.
 
 Energy is extremely important. The same buildings that provide energy also provide you with Power. The most basic reasons of why energy is so important is the fact that your units require it in order to fire their weapons. As a result, if you get in the middle of a battle and run out of energy, your units will no longer be able to fire, and that might not only cost you the battle, it might also cost you the game!
 
@@ -32,18 +31,13 @@ Energy storage can be supplemented with Supply Depots. Energy storage is arguabl
 
 Energy can be obtained via the following buildings:
 
-Basic Generator
-Medium Generator
-Geothermal Generator
-Advanced Generator
+Basic Generator, this gives +5 energy generation.
+Geothermal Generator, this gives +10 energy generation.
+Advanced Generator, this gives +10 energy generation, but requires tech level 2.
 
 # Generators
 
-Generators provide energy for your army to operate effectively. Every time a unit fires a weapon, energy is used to create the projectile. All units draw energy form your energy reserves in order to make this happen. If your reserves are empty, your units will not fire. This fact alone makes generators the single most important units in the game. Energy is also used for powering shields and other utility purposes. The available generators are the Resource Node/Basic/Medium/Geothermal/Advanced Generators. 
-
-## Resource Node Generators (RNG)
-
-Resource Node Generators can only be placed on Resource Nodes that are distributed throughout the map. Resource Nodes will produce a varying amount of energy based upon how resource rich the node happens to be. Resource Node Generators are generally more cost effective than any other generators (save for Geothermal Generators), however, the fact that resource nodes can be in dangerous areas should give you pause as to whether it would be more cost effective to use an RNG or a regular Generator.
+Generators provide energy for your army to operate effectively. Every time a unit fires a weapon, energy is used to create the projectile. All units draw energy form your energy reserves in order to make this happen. If your reserves are empty, your units will not fire. This fact alone makes generators the single most important building in the game. Energy is also used for powering shields and other utility purposes. The available generators are the /Basic/Geothermal/Advanced Generators. 
 
 ## Geothermal Generators
 
