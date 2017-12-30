@@ -2,7 +2,9 @@ Welcome to the Evolution-RTS wiki, this is where you can find out more about the
 
 ## How to play Evolution RTS (6 Minute Video)
 
-[![How to Play Evolution RTS Crash Course video](https://i.imgur.com/YML8QW1.png)](https://youtu.be/irQlZzQxfBQ "How to Play Evolution RTS Crash Course video")
+
+
+[![How to Play Evolution RTS Crash Course video](https://i.imgur.com/NRaZy0F.jpg)](https://youtu.be/WDDUtq72HAU "How to Play Evolution RTS - Primer")
 
 ## Game Updates
 
