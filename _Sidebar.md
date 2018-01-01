@@ -1,7 +1,7 @@
 # [[Home|Home]]
 
 # How to Play
- * [[Using Selections|How-to-Play:-Using-Selections]]
+ * [[Using Selections|How-to-Play-•-Using-Selections]]
  * [[Giving Orders|How-to-Play:-Giving-Orders]]
  * [[Quick Command Reference|How-to-Play:-Command-Reference]]
 
