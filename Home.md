@@ -1,6 +1,6 @@
 Welcome to the Evolution-RTS wiki, this is where you can find out more about the game and how to play it!
 
-## How to play Evolution RTS (6 Minute Video)
+## How to play Evolution RTS (17 Minute Video)
 
 
 
