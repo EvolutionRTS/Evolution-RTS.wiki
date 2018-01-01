@@ -7,21 +7,22 @@ Each weapon in the game is modified by the armor class of what that weapon is hi
 
 ![](https://i.imgur.com/6N29bfB.png) 
 
-One bullet means that it does the most damage to Light Armor
+**One bullet means that it does the most damage to Light Armor**
 
 
 ![](https://i.imgur.com/7CJtTbQ.png) 
 
-3 Bullets means that it does the most damage to armored. 
+**3 Bullets means that it does the most damage to armored. **
 
 
 ![](https://i.imgur.com/13wsNeg.png) 
 
-An explosion icon means that it does the most damage to buildings.
+**An explosion icon means that it does the most damage to buildings.**
 
 
 ![](https://i.imgur.com/wc9BnGw.png) 
 
-Armored units have a special icon next to them. This icon is a grey hexagon with a white inner hexagon.
+**Armored units have a special icon next to them. This icon is a grey hexagon with a white inner hexagon.**
+
 
 It might seem like the armor classes are difficult to understand, but in actuality, they are pretty straightforward. You will, of course, need to get a feel for the game and how the units interact with one another. Much of that will simply take practice and become familiar with the gameplay, but it is quite simple to understand once you see it in action.
