@@ -1,8 +1,3 @@
-# Offensive Buildings
-
-## Lobber
-Lobbers are long range turrets. They are great for taking down anti-nuke shields as you can use them to target the shield and drain its power quite rapidly allowing for your nuclear missile to get through and hit it's target, or you can use it for dealing nice AoE damage to large groups of units.
-
 # Defensive Buildings
 
 ## Immolator
@@ -16,3 +11,10 @@ The protector is an anti nuke shield. When fully charged, the shield can stop a 
 
 ## Rooter
 Rooter is an Anti-Amphibious torpedo launcher. It can easily kill anything that is hidden underwater where most of weapons can't hit.
+
+# Offensive Buildings
+
+## Lobber
+Lobbers are long range turrets. They are great for taking down anti-nuke shields as you can use them to target the shield and drain its power quite rapidly allowing for your nuclear missile to get through and hit it's target, or you can use it for dealing nice AoE damage to large groups of units.
+
+##Eradicator
