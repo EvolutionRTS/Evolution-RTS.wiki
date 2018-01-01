@@ -17,4 +17,4 @@ Rooter is an Anti-Amphibious torpedo launcher. It can easily kill anything that 
 ## Lobber
 Lobbers are long range turrets. They are great for taking down anti-nuke shields as you can use them to target the shield and drain its power quite rapidly allowing for your nuclear missile to get through and hit it's target, or you can use it for dealing nice AoE damage to large groups of units.
 
-##Eradicator
+## Eradicator
