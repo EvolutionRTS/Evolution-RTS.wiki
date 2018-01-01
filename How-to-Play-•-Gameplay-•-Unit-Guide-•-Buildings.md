@@ -7,7 +7,7 @@ Immolators are turrets that deal high damage towards enemy units that are heavil
 Lightning Rods are turrets that deal lower damage than their Immolator counterpart but have a much faster fire rate and deal more damage against lightly armored units such as [raiders](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play:Gameplay:-Units). They will do better against swarms of lightly armored units than an Immolator would but, the Lightning Rod will be weaker against larger heavily armored units such as [Anvils](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#anvil).
 
 ## Protector
-The protector is an anti nuke shield. When fully charged, the shield can stop a nuclear missile and protect you from a devastating blow to your base. They can also connect to other shields such as [Widows](https://github.com/EvolutionRTS/Evolution-RTS/wiki/How-to-Play%3AGameplay%3A-Unit-Guide#widow) and Kmars to share their energy and increase their power.
+The protector is an anti nuke laser. When fully reloaded, the laser can intercept a nuclear missile and protect you from a devastating blow to your base.
 
 ## Rooter
 Rooter is an Anti-Amphibious torpedo launcher. It can easily kill anything that is hidden underwater where most of weapons can't hit.
