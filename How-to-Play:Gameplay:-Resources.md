@@ -4,11 +4,11 @@
 
 # Technology and Upgrades
 
-There are multiple technology and upgrade levels in Evolution RTS. It is important to note that tech and upgrades are not linked. It is perfectly possible to have Tech 0 units are Mark IV upgrade levels (although it would be inadvisable to do so). Tech 0 Is provided by your Overseer. This will allow you to build the most basic structures and units. Further technology advances can be obtained by building a Tech Facility. The Tech Facility will provide Tech 1 once it is built. It can further be upgraded to provide Tech 2 and Tech 3. Higher tech will allow you to build more advanced structures and units.
+There are multiple technology and upgrade levels in Evolution RTS. Tech 0 Is provided by your Overseer. This will allow you to build the most basic structures and units. Further technology advances can be obtained by building a Tech Facility. The Tech Facility will provide Tech 1 once it is built. It can further be upgraded to provide Tech 2 and Tech 3. Higher tech will allow you to build more advanced structures and units.
 
 ## Upgrades
 
-Upgrades are independent of Technology level. The Overseer and Unit Factories can be upgraded by clicking the relevant buttons on the orders menu when those units are selected. The overseer can be upgraded into a variety of forms. Some will provide a large cloak of invisibility to anything in the area, others will provide shielding in a large area.
+The Overseer and Unit Factories can be upgraded by clicking the relevant buttons on the orders menu when those units are selected. The overseer can be upgraded into a variety of forms. Some will provide a large cloak of invisibility to anything in the area, others will provide shielding in a large area.
 
 Factories can be upgraded all the way to Mark IV. This gives your units faster firing rates, more armor and more damage. A Mark IV army will obliterate a Mark I army quite quickly. It should be noted that the higher upgrade level, the more energy will be consumed while firing, so make sure to keep your energy production on pace to supply your army.
 
@@ -21,7 +21,7 @@ You can supplement your metal and by reclaiming [[Energy Cores|How-to-Play:Gamep
 
 # Energy
 
-Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, and Cloaking.
+Energy is used specifically for utilitarian purposes. Those purposes include, Units firing, Recharging shields, Upgrades, and Cloaking.
 
 Energy is extremely important. The same buildings that provide energy also provide you with Power. The most basic reasons of why energy is so important is the fact that your units require it in order to fire their weapons. As a result, if you get in the middle of a battle and run out of energy, your units will no longer be able to fire, and that might not only cost you the battle, it might also cost you the game!
 
@@ -45,7 +45,7 @@ Geothermal Generators can only be placed on spots that have smoke coming out of 
 
 # Supply
 
-Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Energy maximum reserves by +25 per Depot.
+Supply is similar to population seen in other RTS games. Attack units use Supply, and thus you cannot build any more of them once you reached the Supply limit. Supply Depots also increase Energy and Metal maximum reserves by +25 per Depot.
 
 In addition to increasing your army supply limit, Supply Depots are excellent tools to help buffer your Energy reserves. When your Metal and Energy reserves are full, any excess is wasted (if in a 1v1 game, otherwise it spills over to your allies in team games), so it makes a lot of sense to have a large buffer zone for your resources. It can allow you to have much greater staying power in a large battles where your units are using tons of energy in order to keep fighting.
 
