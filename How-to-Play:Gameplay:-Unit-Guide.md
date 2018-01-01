@@ -1,7 +1,7 @@
 # Unit Types
 These are the different types of units and what they can do in Evolution RTS. Use this knowledge wisely as it can help you defeat your enemy while in battle.
 
-## All Terrain
+## All Terrain Tanks
 Spider-like units that have the ability to move to just about anywhere no matter the terrain, except water. These units cannot fire at units that are underwater. However, they have quite high health and that makes them a formidable foe in large numbers. All Terrain units are able to cloak and stay hidden. However radar can reveal them to enemy units if/when they move. Additionally, when cloaked units fire, they will become uncloaked, revealing themselves to the enemy.
 
 ### Anarchid
@@ -27,7 +27,7 @@ The Widow is a small portable shield generator unit. It is able to protect sever
 
 --
 
-## Amphibious
+## Amphibious Tanks
 Amphibious units are able to move freely underwater and shoot from underwater as other units are not able to do this. They are formidable foes when fighting on a map that is primarily underwater. They are also some of the fastest land units in the game.
 
 ### Leveler
@@ -52,6 +52,8 @@ The Dicer is the amphibious riot unit. The Dicer is built as a "crowd control" k
 ### Spitter
 The Spitter is a long range missile support unit. It is good against bases and heavy units. It is not well suited for attacking small units such as raider though.
 
-
+## H-Bots
 
 ## Hover Tanks
+
+## Aircraft
