@@ -6,7 +6,7 @@
  * [[Quick Command Reference|How-to-Play-•-Command-Reference]]
 
     ## Gameplay
-     * [[Resources|How-to-Play:Gameplay:-Resources]]
+     * [[Resources|How-to-Play-•-Gameplay-•-Resources]]
      * [[Unit Guide|How-to-Play:Gameplay:-Unit-Guide]]
           * [[Armor Classes|How-to-Play:Gameplay:Unit-Guide:-Armor-Classes]]
           * [[Buildings|How-to-Play:Gameplay:Unit-Guide:-Buildings]]
