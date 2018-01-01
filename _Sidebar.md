@@ -7,6 +7,6 @@
 
     ## Gameplay
      * [[Resources|How-to-Play-•-Gameplay-•-Resources]]
-     * [[Unit Guide|How-to-Play-•-Gameplay-•-Unit-Guide]]
      * [[Armor Classes|How-to-Play-•-Gameplay-•-Armor-Classes]]
+     * [[Unit Guide|How-to-Play-•-Gameplay-•-Unit-Guide]]
      * [[Buildings|How-to-Play-•-Gameplay-•-Buildings]]
