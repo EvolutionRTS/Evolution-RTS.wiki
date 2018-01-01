@@ -12,7 +12,7 @@ Each weapon in the game is modified by the armor class of what that weapon is hi
 
 ![](https://i.imgur.com/7CJtTbQ.png) 
 
-**3 Bullets means that it does the most damage to armored. **
+**3 Bullets means that it does the most damage to armored.**
 
 
 ![](https://i.imgur.com/13wsNeg.png) 
