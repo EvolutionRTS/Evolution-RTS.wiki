@@ -16,8 +16,7 @@ Factories can be upgraded all the way to Mark IV. This gives your units faster f
 
 Metal is used solely for construction projects, whether you are trying to build a turret, factory, generator, tank, aircraft, etc, Metal is what is used for that construction project. More metal income means that you can build more things simultaneously, faster. You start out with a 1 metal income, and you need to build mexes to increase this income. Mex spot can be found all through out a map, and the best way to build mexes is by using the "Area Mex" button, which is on your Overseer and Lifter.
 
-If your available metal is equal to your maximum metal storage amount, metal income will be ignored, wasting potential resources. However, if you have allies a percentage is spilled over to them, providing that they aren't maxed out as well. 
-You can supplement your metal and by reclaiming [[Energy Cores|How-to-Play:Gameplay:-Energy-Cores]].
+If your available metal is equal to your maximum metal storage amount, metal income will be ignored, wasting potential resources. However, if you have allies a percentage is spilled over to them, providing that they aren't maxed out as well.
 
 # Energy
 
