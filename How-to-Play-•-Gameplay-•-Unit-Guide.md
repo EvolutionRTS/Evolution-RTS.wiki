@@ -1,3 +1,16 @@
+# Utility Units
+
+## Lifter
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ehbotengineer.png)
+
+The lifter has the same build list as the Overseer, allowing it to act as a backup builder when needed. Additionally, it can traverse anywhere on the map without difficulty.
+
+Can deploy into a stationary builder turret which gets massively expanded build range and an area heal ability
+
+## O.R.B.
+
+## B.O.X.
+
 # All Terrain Tanks
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eminifac.png)
 
@@ -92,6 +105,7 @@ The A.K. is a raider equipped with a long range shotgun. It deals moderate damag
 
 ## Thud
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ehbotthud.png)
+
 The Thud is an all purpose ballistic can opener. It deals high damage to both light and armored units, and is also good for taking out buildings as well. It's shots have some Area of Effect so it will do more damage to tightly grouped units, but it is slow and it's rate of fire is low.
 
 ## Sniper
@@ -111,6 +125,8 @@ The Karganneth is basically a mobile gatling turret. Fun fact, it can actually d
 
 # Hover Tanks
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ebasefactory.png)
+
+Hover tanks have the ability to easily traverse water, easily skirting above its surface and being able to quickly position themselves in the front lines of battle. The Hover Tank factory easily has the most available diversity allowing for extremely flexibility, but at the same time it is important to use all of the available tanks together for the best results.
 
 ## Kite
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/elighttank3.png)
