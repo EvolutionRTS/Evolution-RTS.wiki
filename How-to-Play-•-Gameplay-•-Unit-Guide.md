@@ -8,8 +8,14 @@ The lifter has the same build list as the Overseer, allowing it to act as a back
 Can deploy into a stationary builder turret which gets massively expanded build range and an area heal ability
 
 ## O.R.B.
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eorb.png)
+
+The ORB is a combination field medic and build assistant. They have a large area heal ability and they have the capability to help build structures and units. With upgrades, they can get quite powerful. You will want to make sure that you have quite a few in your base.
 
 ## B.O.X.
+![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/ebox.png)
+
+The BOX is an armored Radar/Line of Sight/Seismic/Sonar Detector. Essentially it is an all in one detection unit. Bonus, it's fairly hard to kill. Really useful to have with your army as you will be able to see out of range troop movements.
 
 # All Terrain Tanks
 ![](https://github.com/EvolutionRTS/Evolution-RTS/blob/master/unitpics/eminifac.png)
